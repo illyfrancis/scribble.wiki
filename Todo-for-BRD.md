@@ -1,7 +1,7 @@
 Updates to BRD
 ==============
 
-* Refine accounts set up process (?)
+1. Refine accounts set up process (?)
 * Describe the linkage / association between accounts -> transactions (for each type)
     - and identify which system/component is responsible for maintaining
 * Describe the association between transactions (which field identifies etc)
