@@ -1,7 +1,7 @@
 Updates to BRD
 ==============
 
-1. Clarify the assumption on multiple accounts structure and identify the system that manages accounts lifecycle
+1. Clarify the assumption on multiple accounts structure and identify the system that manages accounts life cycle
 * Describe the linkage / association between accounts -> transactions (for each type)
     - and identify which system/component is responsible for maintaining
 * Describe the association between transactions (which field identifies etc)
