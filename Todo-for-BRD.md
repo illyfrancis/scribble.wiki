@@ -11,8 +11,3 @@
     - instead of seeing it as ETL, describe in terms of event
         - the source systems may be an extension to existing component or a new sub-component implementing the rule/condition identified above
 * Remove reference to ETL
-
-#### Design to produce
-
-* Define messages for each flow between the source system and UTR
-* Break up UTR component (not part of BRD?)
