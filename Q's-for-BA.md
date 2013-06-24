@@ -3,5 +3,6 @@
     * For example, is there an account number field in the transaction? 
 * What about the relationship between transactions for Acct A and transactions for Account B/C?
     * Any examples?
-* The assumption is that UAF will hold the relationship between Accounts A/B/C. Does this mean given Account A, it can tell its associated accounts B/C? and also the reverse?
+* The assumption is that UAF will hold the relationship between Accounts A/B/C. 
+    * Does this mean given Account A, it can tell its associated accounts B/C? and also the reverse?
 * Is there a requirement to 'expose' the internal transaction identifier to SEB through UTR message?
