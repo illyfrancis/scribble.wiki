@@ -1,3 +1,5 @@
+#### For BA
+
 * How to distinguish the transactions for Acct A vs Acct B and C?
 * What's the association between the accounts and its transaction records?
     * For example, is there an account number field in the transaction? 
@@ -9,3 +11,5 @@
 
 ### More general Q's for everyone
 
+* In the doc, there's additional message for Request FX Execution (relating to UTR3)
+    * Need to describe and confirm
