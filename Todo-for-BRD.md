@@ -1,5 +1,4 @@
-Updates to BRD
---------------
+#### Updates to BRD
 
 1. Clarify the assumption on multiple accounts structure and identify the system that manages accounts life cycle
 * Describe the linkage / association between accounts -> transactions (for each type)
@@ -13,8 +12,7 @@ Updates to BRD
         - the source systems may be an extension to existing component or a new sub-component implementing the rule/condition identified above
 * Remove reference to ETL
 
-Design to produce
------------------
+#### Design to produce
 
 * Define messages for each flow between the source system and UTR
 * Break up UTR component (not part of BRD?)
