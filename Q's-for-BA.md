@@ -9,7 +9,7 @@
     * Does this mean given Account A, it can tell its associated accounts B/C? and also the reverse?
 * Is there a requirement to 'expose' the internal transaction identifier to SEB through UTR message?
 
-### More general Q's for everyone
+#### More general Q's for everyone
 
 * In the doc, there's additional message for Request FX Execution (relating to UTR3)
     * Need to describe and confirm
