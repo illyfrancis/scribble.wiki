@@ -4,3 +4,10 @@
 * Creation and dispatch UTR messages to SEB
 
 #### Adapters
+
+***
+
+#### How to handle things?
+
+* Message loss?
+* Exception
