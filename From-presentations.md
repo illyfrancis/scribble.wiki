@@ -89,3 +89,17 @@ When to use boxed primitives
       }
       ...
     }
+
+##### On Java 7, Objects is available (No need for Guava)
+
+#### 9. hashcode
+
+##### General contract
+* Calling hashCode on same object, same JVM , must return the same integer
+* if two objects are equal must return same integer on each object
+* 
+
+##### How to implement
+* Want uniform distribution
+* refer to book for detail
+* or use Guava `return Objects.hashCode(areaCode, prefix, lineNumber);`
