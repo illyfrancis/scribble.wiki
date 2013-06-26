@@ -2,7 +2,7 @@
 
 * Akka in Action (Manning) - intro chapter 1 (done)
 * Akka Essentials (reading it)
-    * Download [examples](http://www.packtpub.com/code_download/10503)
+    * Download [examples](http://www.packtpub.com/code_download/10503) for the book
 
 #### Akka/Scala Actor
 
