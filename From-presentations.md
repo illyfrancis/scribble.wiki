@@ -56,7 +56,36 @@ When to use boxed primitives
 
 ##### Know when not to override
 * Inherently unique instances (e.g. thread)
-* 'logical equality' unimportant
-* superclass does the right thing
-* equals will never be invoked
-* singletons
+* 'logical equality' unimportant (e.g. random)
+* superclass does the right thing (e.g. collections)
+* equals will never be invoked (e.g. private class)
+* singletons (also enums)
+
+##### Contract
+* reflexivity
+* symmetry
+* transitivity
+* consistency
+* non-nullity
+
+##### You cannot extend an instantiable class and add a value component while preserving the equals contract! => use composition instead of inheritance
+
+##### Use Guava for equals
+
+    public class Person {
+      final String name, nickname;
+      final Movie favMovie;
+
+      @Override public boolean equals(Object object) {
+        if (object == this)
+          return true;
+        if (object instanceof Person) {
+          Person that = (Person) Object;
+          return Objects.equal(this.name, that.name)
+            && Objects.equal(this.nickname, that.nickname)
+            && Objects.equal(this.favMovie, that.faveMovie);
+        }
+        return false;
+      }
+      ...
+    }
