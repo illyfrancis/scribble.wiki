@@ -4,4 +4,7 @@
 
 * Supervisors handle failures BELOW them. Sentinels handle failure ABOVE
 
+***
+
+### Effective Java reloaded
 
