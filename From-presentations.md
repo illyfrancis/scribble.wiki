@@ -6,6 +6,12 @@
 
 ***
 
+### How to write clean, testable code
+
+* [link](http://www.youtube.com/watch?v=XcT4yYu_TTs)
+
+***
+
 ### [Effective Java reloaded](http://www.infoq.com/presentations/Effective-Java-techniques)
 
 #### Forward
