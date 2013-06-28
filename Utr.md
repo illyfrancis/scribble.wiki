@@ -24,6 +24,8 @@
 * The assumption is that UAF will hold the relationship between Accounts A/B/C. 
     * Does this mean given Account A, it can tell its associated accounts B/C? and also the reverse?
 * Is there a requirement to 'expose' the internal transaction identifier to SEB through UTR message?
+    * If not, how to cater for SEB's inquiry wrt a transaction which is known only by its UTR id within BBH
+    * If exposed SEB should inquire with internal transaction id
 
 #### More general Q's for everyone
 
