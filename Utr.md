@@ -16,6 +16,7 @@
 
 #### Q's For BA
 
+* Start with accounts structure
 * How to distinguish the transactions for Acct A vs Acct B and C?
 * What's the association between the accounts and its transaction records?
     * For example, is there an account number field in the transaction? 
