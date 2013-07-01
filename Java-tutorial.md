@@ -9,3 +9,4 @@
     4. Memory mapping
     5. Character encoding and searching
 * [Oracle tutorial](http://docs.oracle.com/javase/tutorial/essential/io/fileio.html)
+    * [Watch Service](http://docs.oracle.com/javase/tutorial/essential/io/notification.html)
