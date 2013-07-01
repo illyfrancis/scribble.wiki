@@ -3,7 +3,7 @@
 
 #### NIO
 * [Five ways to max NIO and NIO2](http://www.javaworld.com/javaworld/jw-10-2012/121016-maximize-java-nio-and-nio2-for-application-responsiveness.html)
-    1. File change notification
+    1. File change notification (Watch Service API)
     2. Selectors and asynchronous I/O
     3. Channels
     4. Memory mapping
