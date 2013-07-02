@@ -12,4 +12,4 @@
     * [Watch Service](http://docs.oracle.com/javase/tutorial/essential/io/notification.html)
 
 #### Concurrent maps
-* [SO](http://stackoverflow.com/questions/11126684/using-concurenthashmap-and-atomicinteger-as-instance-variables-within-a-spring-s)
+* Usage of `ConcurrentHashMap` within Spring service class [SO](http://stackoverflow.com/questions/11126684/using-concurenthashmap-and-atomicinteger-as-instance-variables-within-a-spring-s)
