@@ -11,7 +11,7 @@
 
 * [Standard deviation](http://www.investopedia.com/video/play/standard-deviation/)
    * or variance, so higher the SD more risky it is
-* For example, if the annual rate of return of a security over five terms
+##### For example, if the annual rate of return of a security over five terms
 
     Given monthly returns of 2%, 7.5%, 1%, 6%, 1.5%
     the average is 3.6% then
@@ -23,4 +23,3 @@
     Sum = 34.7 / (5 terms - 1) = 8.675
     sqrt(8.675) = 2.9 (standard deviation)
 
-    public class Me
