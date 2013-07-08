@@ -10,7 +10,8 @@
 ### General
 
 * [Standard deviation](http://www.investopedia.com/video/play/standard-deviation/)
-   * or variance, so higher the SD more risky it is
+    * or variance, so higher the SD more risky it is
+    * proper [formula](http://www.mathsisfun.com/data/standard-deviation-formulas.html)
 
 ##### For example, if the annual rate of return of a security over five terms
 
@@ -25,4 +26,3 @@
 
     Sum = 34.7 / (5 terms - 1) = 8.675
     sqrt(8.675) = 2.9 (standard deviation)
-
