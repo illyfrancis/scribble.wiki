@@ -12,9 +12,12 @@
 * [Standard deviation](http://www.investopedia.com/video/play/standard-deviation/)
     * or variance, so higher the SD more risky it is
     * proper [formula](http://www.mathsisfun.com/data/standard-deviation-formulas.html)
+    * Note Population Standard Deviation uses 1/N
+    * Sample Standard Deviation uses 1/(N-1)
 
-##### For example, if the annual rate of return of a security over five terms
+##### For example, using Sample SD formula
 
+    if the annual rate of return of a security over five terms
     Given monthly returns of 2%, 7.5%, 1%, 6%, 1.5%
     then the average is 3.6%
 
