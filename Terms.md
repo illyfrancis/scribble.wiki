@@ -4,7 +4,7 @@
 * DTC - [Depository trust & clearing corporation](http://en.wikipedia.org/wiki/Depository_Trust_Company)
 
 ### For Funds (Mutual funds / Exchange traded funds)
-* NAV - (Net Asset Value)[http://www.investopedia.com/video/play/net-asset-value/]
+* NAV - [Net Asset Value](http://www.investopedia.com/video/play/net-asset-value/)
     * video explaining...
 
 ### Derivatives
@@ -35,4 +35,6 @@
     sqrt(8.675) = 2.9 (standard deviation)
 
 ### Mean value
-* Arithmatic mean - sum then divide (` (a + b + c) / 3`)
+* Arithmatic mean - sum then divide : ` (a + b + c) / 3 `
+* Geometric mean - multiply all then take the root of number : ` (a * b * c)^(1/3) `
+* The geometric mean takes previous values into account by linking them so it may be more relevant when averaging the funds performance etc
