@@ -14,7 +14,7 @@
     * Cleared derivatives, which like OTC derivatives are negotiated bilaterally but like listed derivatives are booked with a clearing house
 
 ### [Standard deviation](http://www.investopedia.com/video/play/standard-deviation/)
-* or variance, so higher the SD more risky it is
+* variance (before sqrt), so higher the SD more risky it is
 * proper [formula](http://www.mathsisfun.com/data/standard-deviation-formulas.html)
 * Note Population Standard Deviation uses 1/N
 * Sample Standard Deviation uses 1/(N-1)
@@ -33,3 +33,6 @@
 
     Sum = 34.7 / (5 terms - 1) = 8.675
     sqrt(8.675) = 2.9 (standard deviation)
+
+### Mean value
+* Arithmatic mean - sum then divide (` (a + b + c) / 3`)
