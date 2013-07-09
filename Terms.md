@@ -13,13 +13,11 @@
     * Standardized, exchange-traded derivatives - listed derivatives or **futures**. In contrast with OTC derivatives, listed derivatives are executed over a centralized trading venue known as an exchange and then booked with a central counter party known as a clearing house.
     * Cleared derivatives, which like OTC derivatives are negotiated bilaterally but like listed derivatives are booked with a clearing house
 
-### General
-
-* [Standard deviation](http://www.investopedia.com/video/play/standard-deviation/)
-    * or variance, so higher the SD more risky it is
-    * proper [formula](http://www.mathsisfun.com/data/standard-deviation-formulas.html)
-    * Note Population Standard Deviation uses 1/N
-    * Sample Standard Deviation uses 1/(N-1)
+### [Standard deviation](http://www.investopedia.com/video/play/standard-deviation/)
+* or variance, so higher the SD more risky it is
+* proper [formula](http://www.mathsisfun.com/data/standard-deviation-formulas.html)
+* Note Population Standard Deviation uses 1/N
+* Sample Standard Deviation uses 1/(N-1)
 
 ##### For example, using Sample SD formula
 
