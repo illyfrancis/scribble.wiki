@@ -69,4 +69,4 @@
 
 ##### MIC
 * Market identification code - [ISO 10383](http://www.iso15022.org/MIC/homepageMIC.htm)
-* Codes for exchanges and market identification
+* Codes for exchanges and market identification, looks like ` **** `
