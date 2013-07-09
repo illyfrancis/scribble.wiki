@@ -60,7 +60,7 @@
 ### General
 ##### BIC
 * Bank identifier codes == Swift address or codes == ISO 9362
-* Format - 8 or 11 characters ` **** ** ** **** `
+* Format - 8 or 11 characters ` **** ** ** *** `
     * Bankcode (4)
     * ISO3166-1alpha contry code (2)
     * Location code (2)
