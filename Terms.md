@@ -26,6 +26,9 @@
 
     * An example with CDS buyer, Bond issuer, and CDS seller in this [video](http://www.investopedia.com/video/play/credit-default-swaps/)
 
+* CDX - Credit default swap index
+    * A credit derivative used to hedge credit risk or to take a position on a basket of credit entities. Unlike a credit default swap, which is an over the counter credit derivative, a credit default swap index is a completely standardized credit security and may therefore be more liquid and trade at a smaller bid-offer spread. This means that it can be cheaper to hedge a portfolio of credit default swaps or bonds with a CDS index than it would be to buy many single name CDS to achieve a similar effect. Credit default swap indexes are benchmarks for protecting investors owning bonds against default and traders use them to speculate on changes in credit quality. (from [wiki](http://en.wikipedia.org/wiki/Credit_default_swap_index))
+
 ### [Standard deviation](http://www.investopedia.com/video/play/standard-deviation/)
 * variance (before sqrt), so higher the SD more risky it is
 * proper [formula](http://www.mathsisfun.com/data/standard-deviation-formulas.html)
