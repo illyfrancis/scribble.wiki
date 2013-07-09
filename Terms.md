@@ -7,6 +7,12 @@
 * NAV - (Net Asset Value)[http://www.investopedia.com/video/play/net-asset-value/]
     * video explaining...
 
+### Derivatives
+* [Three categories](http://www.isda.org/educat/faqs.html)
+    * OTC - customized, bilateral agreements that transfer risk from one party to the other. OTC derivatives, are sometimes called swap agreements or swaps, are negotiated privately between the two parties and then booked directly with each other
+    * Standardized, exchange-traded derivatives - listed derivatives or futures. In contrast with OTC derivatives, listed derivatives are executed over a centralized trading venue known as an exchange and then booked with a central counter party known as a clearing house.
+    * Cleared derivatives, which like OTC derivatives are negotiated bilaterally but like listed derivatives are booked with a clearing house
+
 ### General
 
 * [Standard deviation](http://www.investopedia.com/video/play/standard-deviation/)
