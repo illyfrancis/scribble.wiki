@@ -56,3 +56,16 @@
 * Arithmatic mean - sum then divide : ` (a + b + c) / 3 `
 * Geometric mean - multiply all then take the root of number : ` (a * b * c)^(1/3) `
 * The geometric mean takes previous values into account by linking them so it may be more relevant when averaging the funds performance etc
+
+### General
+##### BIC
+* Bank identifier codes == Swift address or codes == ISO 9362
+* Format - 8 or 11 characters ` **** ** ** **** `
+    * Bankcode (4)
+    * ISO3166-1alpha contry code (2)
+    * Location code (2)
+    * Branch code (3) - optional, 'XXX' for primary office
+    * when given 8 chars, assume primary office
+
+##### MIC
+* Market identification code - ISO 10383
