@@ -17,7 +17,12 @@
     * A bilateral agreement to exchange cash flows at specified intervals (payment dates) during the agreed-upon life of the transaction (maturity or tenor). Entering a swap typically does not require the payment of a fee
 
 * Interest rate swaps
-    * An agreement to exchange interest rate cash flows, calculated on a notional principal amount, at specified intervals (payment dates) during the life of the agreement. Each party's payment obligation is computed using a different interest rate. In an interest rate swap, the notional principal is never exchanged. Although there are no standardized swaps, a plain vanilla swap typically refers to a generic interest rate swap in which one party pays a fixed rate and one party pays a floating rate (usually Libor - The London Interbank Offered Rate).
+    * An agreement to exchange interest rate cash flows, calculated on a notional principal amount, at specified intervals (payment dates) during the life of the agreement. Each party's payment obligation is computed using a different interest rate. In an interest rate swap, the notional principal is never exchanged. Although there are no standardized swaps, a **plain vanilla swap** typically refers to a generic interest rate swap in which one party pays a fixed rate and one party pays a floating rate (usually Libor - The London Interbank Offered Rate).
+
+* CDS - credit default swap
+    * A swap designed to transfer the credit exposure of fixed income products between parties. Also referred to as a credit derivative contract, where the purchaser of the swap makes payments up until the maturity date of a contract. Payments are made to the seller of the swap. In return, the seller agrees to pay off a third party debt if this party defaults on the load. A CDS is considered insurance against non-payment. A buyer of a CDS might be speculating on the possibility that the third party will indeed default.
+
+    * The buyer of a credit default swap receives credit protection, whereas the seller of the swap guarantees the credit worthiness of the debt security. In doing so, the risk of default is transferred from the holder of the fixed income security to the seller of the swap.
 
 ### [Standard deviation](http://www.investopedia.com/video/play/standard-deviation/)
 * variance (before sqrt), so higher the SD more risky it is
