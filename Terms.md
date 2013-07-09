@@ -77,3 +77,6 @@
 ##### MIC
 * Market identification code - [ISO 10383](http://www.iso15022.org/MIC/homepageMIC.htm)
 * Codes for exchanges and market identification, looks like ` **** `
+
+##### FpML
+* Progress/IONA - [some product info](http://documentation.progress.com/output/Iona/artix/data_services/3.8/user_guide/whgdata/whlstt82.htm#82)
