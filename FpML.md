@@ -8,6 +8,7 @@
 ### Blogs & Open source projects
 * [Introduction To Using Financial Products Markup Language (FpML) With Microsoft Tools](http://richnewman.wordpress.com/2008/02/23/table-of-contents-introduction-to-using-financial-products-markup-language-fpml-with-microsoft-net-tools/)
 * FpML with JAXB and Maven - [link](http://www.stephennimmo.com/generate-java-objects-for-fpml-using-jaxb-and-maven-the-easy-way/)
+* [webinar-processing-high-volume-data-feeds-mongodb-fix-fpml-and-swift-association-c24](http://www.10gen.com/presentations/webinar-processing-high-volume-data-feeds-mongodb-fix-fpml-and-swift-association-c24)
 
 ### Products
 * [C24](http://www.c24.biz/c24-io-financial-messaging-reference-implementations.html)
