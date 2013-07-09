@@ -18,6 +18,7 @@
 
 * Interest rate swaps
     * An agreement to exchange interest rate cash flows, calculated on a notional principal amount, at specified intervals (payment dates) during the life of the agreement. Each party's payment obligation is computed using a different interest rate. In an interest rate swap, the notional principal is never exchanged. Although there are no standardized swaps, a **plain vanilla swap** typically refers to a generic interest rate swap in which one party pays a fixed rate and one party pays a floating rate (usually Libor - The London Interbank Offered Rate).
+    * Various [examples](http://www.fpml.org/spec/2003/wd-fpml-4-0-2003-08-04/html/fpml-4-0-examples.html#Interest Rate Derivative Examples) of IRS represented by FpML
 
 * CDS - credit default swap
     * A swap designed to transfer the credit exposure of fixed income products between parties. Also referred to as a credit derivative contract, where the purchaser of the swap makes payments up until the maturity date of a contract. Payments are made to the seller of the swap. In return, the seller agrees to pay off a third party debt if this party defaults on the load. A CDS is considered insurance against non-payment. A buyer of a CDS might be speculating on the possibility that the third party will indeed default.
