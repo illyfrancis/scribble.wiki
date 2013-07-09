@@ -1,0 +1,12 @@
+### Info & documentations
+* www.fpml.org/documents/FpML5-products-framework.pdf‎
+* http://www.fpml.org/spec/fpml-4-5-5-tr-1/html/
+* Start with this - http://www.fpml.org/about/faq.html
+
+### Blogs & Open source projects
+* [Introduction To Using Financial Products Markup Language (FpML) With Microsoft Tools](http://richnewman.wordpress.com/2008/02/23/table-of-contents-introduction-to-using-financial-products-markup-language-fpml-with-microsoft-net-tools/)
+
+### Products
+* [C24](http://www.c24.biz/c24-io-financial-messaging-reference-implementations.html)
+* Progress/IONA - [some product info](http://documentation.progress.com/output/Iona/artix/data_services/3.8/user_guide/whgdata/whlstt82.htm#82)
+* Progress community site - [Atrix Data Services Product Doc](http://communities.progress.com/pcom/docs/DOC-105235)
