@@ -13,6 +13,12 @@
     * Standardized, exchange-traded derivatives - listed derivatives or **futures**. In contrast with OTC derivatives, listed derivatives are executed over a centralized trading venue known as an exchange and then booked with a central counter party known as a clearing house.
     * Cleared derivatives, which like OTC derivatives are negotiated bilaterally but like listed derivatives are booked with a clearing house
 
+* Swap
+    * A bilateral agreement to exchange cash flows at specified intervals (payment dates) during the agreed-upon life of the transaction (maturity or tenor). Entering a swap typically does not require the payment of a fee
+
+* Interest rate swaps
+    * An agreement to exchange interest rate cash flows, calculated on a notional principal amount, at specified intervals (payment dates) during the life of the agreement. Each party's payment obligation is computed using a different interest rate. In an interest rate swap, the notional principal is never exchanged. Although there are no standardized swaps, a plain vanilla swap typically refers to a generic interest rate swap in which one party pays a fixed rate and one party pays a floating rate (usually Libor - The London Interbank Offered Rate).
+
 ### [Standard deviation](http://www.investopedia.com/video/play/standard-deviation/)
 * variance (before sqrt), so higher the SD more risky it is
 * proper [formula](http://www.mathsisfun.com/data/standard-deviation-formulas.html)
