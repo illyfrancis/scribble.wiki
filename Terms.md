@@ -24,6 +24,8 @@
 
     * The buyer of a credit default swap receives credit protection, whereas the seller of the swap guarantees the credit worthiness of the debt security. In doing so, the risk of default is transferred from the holder of the fixed income security to the seller of the swap.
 
+    * An example with CDS buyer, Bond issuer, and CDS seller [video](http://www.investopedia.com/video/play/credit-default-swaps/)
+
 ### [Standard deviation](http://www.investopedia.com/video/play/standard-deviation/)
 * variance (before sqrt), so higher the SD more risky it is
 * proper [formula](http://www.mathsisfun.com/data/standard-deviation-formulas.html)
