@@ -2,6 +2,8 @@
 * www.fpml.org/documents/FpML5-products-framework.pdf‎
 * http://www.fpml.org/spec/fpml-4-5-5-tr-1/html/
 * Start with this - http://www.fpml.org/about/faq.html
+* [FpML editor / viewer download](http://www.fpml.org/tools/editor/fpmleditor.html)
+    * BBH is a subscriber member - what is our 
 
 ### Blogs & Open source projects
 * [Introduction To Using Financial Products Markup Language (FpML) With Microsoft Tools](http://richnewman.wordpress.com/2008/02/23/table-of-contents-introduction-to-using-financial-products-markup-language-fpml-with-microsoft-net-tools/)
