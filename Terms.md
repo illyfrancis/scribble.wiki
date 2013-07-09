@@ -68,4 +68,5 @@
     * when given 8 chars, assume primary office
 
 ##### MIC
-* Market identification code - ISO 10383
+* Market identification code - [ISO 10383](http://www.iso15022.org/MIC/homepageMIC.htm)
+* Codes for exchanges and market identification
