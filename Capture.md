@@ -2,6 +2,7 @@
 * What's the current process of capturing messages?
     * assumption is Infomediary
 * Who's the domain expert?
+* Who's the business analyst? and can we have access?
 * How do the clients send the messages through? or how does it arrive at BBH?
     * assuming a message, how does it arrive at BBH incoming MQ? via private network?
     * fax, 
