@@ -11,5 +11,6 @@
 * What is a typical lifecycle of FpML transaction? create, novate, termination etc)?
     * Do we have FpML expert who can give an example using interest rate swap?
     * Is there an element/attrib in FpML message indicating the state?
+        * i.e. given a message, how do we identify the type of message? (create/novate/terminate etc)???
     * What happens now?
 * Will the business specify the BBH standard message
