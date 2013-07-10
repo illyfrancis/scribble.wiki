@@ -9,6 +9,7 @@
     * ftp?
 * **Q for Infom** - it is stated that the cost of adding a new FpML client is ~$60k. What effort goes into
 InfoM to support a new client?
+    * How are the message channels configured? or will be configured? Is it per client? per message type? or combination of both?
     * **Q for biz** - other than the cost, is there any other limitation with InfoM solution/approach? e.g. is the performance an issue?
 * What is a typical lifecycle of FpML transaction? create, novate, termination etc)?
     * Do we have FpML expert who can give an example using interest rate swap?
