@@ -7,7 +7,9 @@
     * assuming a message, how does it arrive at BBH incoming MQ? via private network?
     * fax, 
     * ftp?
-* **Q for Infom** - it is stated that the cost of adding a new FpML client is ~$60k. What effort goes into InfoM to support a new client?
+* **Q for Infom** - it is stated that the cost of adding a new FpML client is ~$60k. What effort goes into
+InfoM to support a new client?
+    * **Q for biz** - other than the cost, is there any other limitation with InfoM solution/approach? e.g. is the performance an issue?
 * What is a typical lifecycle of FpML transaction? create, novate, termination etc)?
     * Do we have FpML expert who can give an example using interest rate swap?
     * Is there an element/attrib in FpML message indicating the state?
