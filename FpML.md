@@ -11,6 +11,7 @@
 * [webinar-processing-high-volume-data-feeds-mongodb-fix-fpml-and-swift-association-c24](http://www.10gen.com/presentations/webinar-processing-high-volume-data-feeds-mongodb-fix-fpml-and-swift-association-c24)
 * C24 example with Mongo - [link](http://www.c24.biz/c24-io-financial-messaging-mongodb-integration.html)
 * Looks like some implementation from [sourceforge](http://infoeng.sourceforge.net/fpml/index.html?org/fpml/x2004/fpML41/ModifyTradeConfirmation.Factory.html) - Look at the Javadoc as a clue for underlying FpML message types
+    * and sort of matching [schema definition](http://www.fpml.org/spec/fpml-4-5-5-tr-1/html/schemaRef/fpml-confirmation-4-5.xsd.html_type_ModifyTradeConfirmation.html)
 
 ### Products
 * [C24](http://www.c24.biz/c24-io-financial-messaging-reference-implementations.html)
