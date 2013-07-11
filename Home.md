@@ -36,3 +36,5 @@
 
 * ForkJoinPool
 * ThreadPool in EE Container
+* Invokedynamic, medthod handel
+    * [invoke dynamic](http://stackoverflow.com/questions/6638735/whats-invokedynamic-and-how-do-i-use-it)
