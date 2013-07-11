@@ -6,4 +6,4 @@
 * [MuleSoft](http://www.mulesoft.com/tomcat-support)
     * Offices in SF, Buenos Aires, London, Sydney (no NY or vicinity)
     * Sent email inquiry 
-        - RFI on production support for Apache Tomcat. Can you please provide detail info around support coverage, SLA, and high level costs for the services provided by Mulesoft? I can be reached by email if further information is required. Thanks.
+        * RFI on production support for Apache Tomcat. Can you please provide detail info around support coverage, SLA, and high level costs for the services provided by Mulesoft? I can be reached by email if further information is required. Thanks.
