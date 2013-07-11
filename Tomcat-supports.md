@@ -4,3 +4,4 @@
 * [Olex](http://olex.openlogic.com/support/tomcat-support)
 * [VMware](http://www.vmware.com/support/product-support/vfabric-suite.html)
 * [MuleSoft](http://www.mulesoft.com/tomcat-support)
+    * Offices in SF, Buenos Aires, London, Sydney (no NY or vicinity)
