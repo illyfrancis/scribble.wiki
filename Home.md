@@ -28,3 +28,5 @@
 
 * Lambda
     * [presentation](http://www.youtube.com/watch?v=X2MtmIa7YSs)
+        * worth re-watching
+        * comparing example around 0:48
