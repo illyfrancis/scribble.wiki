@@ -27,9 +27,11 @@
 #### Java
 
 * Lambda
-    * [presentation](http://www.youtube.com/watch?v=X2MtmIa7YSs)
+    * [presentation](http://www.youtube.com/watch?v=X2MtmIa7YSs) by Brian Goetz(?)
         * worth re-watching
         * comparing example around 0:48
+    * [Jump-starting Lambda programming](http://www.youtube.com/watch?v=bzO5GSujdqI)
+
 * From Java 8, abstract class can be done with interface (with default methods)
 
 * ForkJoinPool
