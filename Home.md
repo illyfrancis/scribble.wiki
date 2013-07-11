@@ -30,5 +30,7 @@
     * [presentation](http://www.youtube.com/watch?v=X2MtmIa7YSs)
         * worth re-watching
         * comparing example around 0:48
+* From Java 8, abstract class can be done with interface (with default methods)
+
 * ForkJoinPool
 * ThreadPool in EE Container
