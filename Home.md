@@ -4,6 +4,11 @@
 * Akka Essentials (reading it)
     * Download [examples](http://www.packtpub.com/code_download/10503) for the book
 
+#### Scala Tutorials
+
+* [Scala School](http://twitter.github.io/scala_school/index.html)
+
+
 #### Akka/Scala Actor
 
 * http://scala-topics.org/basics-of-actors-in-scala-akka-part-1/
