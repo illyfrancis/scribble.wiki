@@ -38,3 +38,5 @@
 * ThreadPool in EE Container
 * Invokedynamic, medthod handel
     * [invoke dynamic](http://stackoverflow.com/questions/6638735/whats-invokedynamic-and-how-do-i-use-it)
+    * Oracle [documentation](http://docs.oracle.com/javase/7/docs/technotes/guides/vm/multiple-language-support.html)
+    * [Another method handles & invokedynamic](https://wikis.oracle.com/display/HotSpotInternals/Method+handles+and+invokedynamic)
