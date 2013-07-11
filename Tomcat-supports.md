@@ -10,6 +10,7 @@
 
 ##### TCO for WAS vs VMWare tcServer
 * [Blog](http://whywebsphere.com/2013/03/11/tco-for-websphere-application-server-vs-vmware-tc-server/) quoting **Prolific** (IBM partner) white paper comparing TCO. Not surprisingly the white paper concludes that VMWare costs 147% more than IBM.
+* [Whitepaper](http://prolifics.com/Collateral/Documents/English-US/wp_WAS_tcServer_TCO_Analysis.pdf) from Proflifics
 
 ##### Comparison to WebSphere
 * This [entry](http://whywebsphere.com/category/tomcat/) is not related to vendor support but gives good argument about why not to use Tomcat over Liberty profile
