@@ -3,6 +3,7 @@
     * for message capture
         * assumption is Infomediary
     * manual process, via fax? receiving excel?
+    * other than FpML what message format does the current process accept?
     * what securities/instruments/security types etc are being handled?
         * interest rate swap (IRD), CDS, CDX, CXT/CDT
         * what else?
