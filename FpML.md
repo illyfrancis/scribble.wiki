@@ -4,6 +4,8 @@
 * Start with this - http://www.fpml.org/about/faq.html
 * [FpML editor / viewer download](http://www.fpml.org/tools/editor/fpmleditor.html)
     * BBH is a subscriber member - what is our 
+* Online [validator](http://www.fpml.org/tools/validator/)
+    * Message vendor - [Message automation](http://www.messageautomation.com/)
 
 ### Blogs & Open source projects
 * [Introduction To Using Financial Products Markup Language (FpML) With Microsoft Tools](http://richnewman.wordpress.com/2008/02/23/table-of-contents-introduction-to-using-financial-products-markup-language-fpml-with-microsoft-net-tools/)
