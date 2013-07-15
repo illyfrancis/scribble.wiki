@@ -28,4 +28,9 @@ InfoM to support a new client?
     * What happens now?
 * Will the business specify the BBH standard message
 
+### Notes about rules engines
 * Rules engine - BAD (refer to martin fowler's [blog](http://martinfowler.com/bliki/RulesEngine.html)
+* Rete algorithm, [wiki](http://en.wikipedia.org/wiki/Rete_algorithm)
+* Products
+    * Drools (open source) -> JBoss Rules (production version of Drools)
+    * JRules
