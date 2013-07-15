@@ -11,6 +11,9 @@
 #### Actors
 
 * Very good presentation on infoq [Actor thinking](http://www.infoq.com/presentations/Actor-Thinking)
+    * ring list example around 0:24:00 
+    * use if as object-capability security (27:00)
+    * *** NEED TO WATCH AGAIN - was falling asleep !!! ***
 
 #### Akka/Scala Actor
 
