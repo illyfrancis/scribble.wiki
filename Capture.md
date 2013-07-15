@@ -27,3 +27,5 @@ InfoM to support a new client?
         * i.e. given a message, how do we identify the state of the message? (create/novate/terminate etc)???
     * What happens now?
 * Will the business specify the BBH standard message
+
+* Rules engine - BAD (refer to martin fowler's [blog](http://martinfowler.com/bliki/RulesEngine.html)
