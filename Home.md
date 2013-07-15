@@ -19,6 +19,9 @@
 * Akka uses dynamic proxy classes in JDK to implement the proxy pattern
     * more on [Dynamic Proxy Classes in JDK](http://docs.oracle.com/javase/6/docs/technotes/guides/reflection/proxy.html)
 
+#### Akka presentation
+* http://www.infoq.com/interviews/boner-akka
+
 #### Akka questions
 
 * Are the number of actors specified/configured in router actor definition bounded by dispatcher config?
