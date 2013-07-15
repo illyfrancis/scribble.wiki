@@ -40,4 +40,8 @@
 * Define messages for each flow between the source system and UTR
 * Break up UTR component (not part of BRD?)
 
+##### Design assumptions
+* UAF maintains the accounts relationship between A, B and C
+    * does this mean given A, UAF can provide related B or C and vice versa?
+
 ***
