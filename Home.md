@@ -8,6 +8,9 @@
 
 * [Scala School](http://twitter.github.io/scala_school/index.html)
 
+#### Actors
+
+* Very good presentation on infoq [Actor thinking](http://www.infoq.com/presentations/Actor-Thinking)
 
 #### Akka/Scala Actor
 
