@@ -33,4 +33,5 @@ InfoM to support a new client?
 * Rete algorithm, [wiki](http://en.wikipedia.org/wiki/Rete_algorithm)
 * Products
     * Drools (open source) -> JBoss Rules (production version of Drools)
+        * jboss drools [tutorial](http://www.mastertheboss.com/drools/jboss-drools-tutorial) with screenshots
     * JRules
