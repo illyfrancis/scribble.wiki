@@ -110,7 +110,11 @@ When to use boxed primitives
 * refer to book for detail
 * or use Guava `return Objects.hashCode(areaCode, prefix, lineNumber);`
 
+***
+
 ### Apache Camel: [Deployment Options](http://download.progress.com/5331/open/adobe/prc/psc/091610_apache_camel_deployment/index.htm)
+
+***
 
 ### IBM MQ
 * [intro video](http://www.youtube.com/watch?v=A1uPLyWNhfY)
