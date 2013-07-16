@@ -34,7 +34,7 @@
     3. Message data - limited to 100MB
 
 ##### WebSphere MQ objects
-* E.g.
+* Example types:
     1. Queues
     2. Channels
     3. Topics
@@ -45,3 +45,14 @@
 * A queue called `queue.abc` is different from a queue called `QUEUE.ABC` - and both of these can be defined on a queue manager, but shouldn't because it's confusing.
 * Objects have attributes or properties that define the behaviour when they are used
 * Some objects have subtypes, which have different sets of props. e.g. the `CONNAME` is an attribute of `SENDER` channels but not of `RECEIVER` channel
+
+##### Queues
+* Types
+    * Local queue - only place where message are physically stored. all other queue types must be defined to point at a local queue
+    * Alias queue - a pointer to a local queue (usually) for convenience for a different applications to use diff names for the same real queue. Alias queue can be used as a pointer to a topic for publish/subscribe applications
+    * Remote queue - another type of pointer. the remote queue definition describes a queue on another queue manager. Application ***cannot*** read messages from remote queues
+    * Model queue - a template, can be used by an application to dynamically create a real queue. often used to create a unique queue for reply messages and then the queue is automatically deleted when the application ends.
+    * Dynamic queue - these queues are created by the process of opening a model queue. They are real queues but cannot be explicitly created through admin interfaces.
+        * Two types:
+            1. _temporary dynamic queue_ (TDQ) - automatically deleted when the application that caused it to be created ends
+            2. _permanent dynamic queue_ (PDQ) - survives the creating application and can be reused by another application
