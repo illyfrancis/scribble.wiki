@@ -27,7 +27,9 @@
 * Is there a requirement to 'expose' the internal transaction identifier to SEB through UTR message?
     * If not, how to cater for SEB's inquiry wrt a transaction which is known only by its UTR id within BBH
     * If exposed SEB should inquire with internal transaction id
-
+* How to interface with SEB?
+    * for both receiving messages from SEB and sending to SEB
+    * should we follow what interM? swift net? (whatever that is?)
 #### More general Q's for everyone
 
 * In the doc, there's additional message for Request FX Execution (relating to UTR3)
