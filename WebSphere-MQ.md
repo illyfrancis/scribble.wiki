@@ -18,6 +18,9 @@
             `DEFINE QLOCAL(MY.QUEUE) DESCR("Teest Queue") DEFPSIST(YES)`
     2. Programmatic control is done with WebSphere MQ messages are sent to, or read from, well-known queues. The messages have documented formats, called the programmable command format (PCF), and many tools and products exist to create and use them.
 
+##### Tutorials
+* IBM - [Using WebSphere MQ as JMS Provider](http://www-01.ibm.com/support/docview.wss?uid=swg27016505)
+
 ##### Topology?
 * Queue
 * Queue Manager
