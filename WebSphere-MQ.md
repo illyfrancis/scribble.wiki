@@ -25,12 +25,16 @@
 
 ##### What about WebSphere Message Broker?
 
-#### MQ Primer
+### MQ Primer
 
-##### Messages
+#### Messages
 * Cosists of three parts
     1. MQ message descriptor (MQMD)
+        * among many other fields, ***persistence*** flag selects whether the message must be treated as persistent and therefore recoverable in a system failure or if the message is non-persistent and can be discarded when an error occurs.
+            * a programmer can explicitly set persistence to be on or off or allow the value to be controlled by a system administrator
+            * **Queues can hold a combination of persistent and non-persistent messages**
     2. Message properties (optional)
+        * most commonly used in publish/subscriptions to provide an additional layer of selection beyond just the topic - similar to an SQL query using the where clause
     3. Message data - limited to 100MB
 
 #### WebSphere MQ objects
@@ -73,3 +77,31 @@
     * **Event queue** - the queue manager generates event messages when certain things happen. E.g. when a queue is nearly full or when an application is not authorized to open a queue. These event messages are written to one of the predefined event queues and can then be processed by management tools. All event queues have similar names that indicate the type of event that is held there.
         * `SYSTEM.ADMIN.QMGR.EVENT` or `SYSTEM.ADMIN.CHANNEL.EVENT` - examples of queue manager event queues
     * **Cluster queue** - a local queue that is configured to advertise its existence withing a WebSphere MQ cluster. Applications can refer to this queue without needing any additional definitions and all the queue mangers in the cluster know how to route messages to it. Usually there are multiple cluster queues of the same name within the cluster.The sending queue manager selects which cluster queue to use based on a workload balancing algorithm
+
+##### Topic objects
+* only since WebSphere MQ v7.0
+* character string describes the nature of the data that is published in a pub/sub system
+* Instead of including a specific destination address in each message, a publisher assigns a topic to the message
+* The queue manager matches the topic with a list of subscribers and delivers a copy of the published message to each of those subscribers
+* usually choose the topics that fit into a hierarchical tree structure - helps with establishing security policies and makes it easy for applications to subscribe to multiple topics in a single step
+* topic objects represent a subset of the topics that are used by applications
+* read more ...
+
+##### Channels
+* Logical communication link, two types in WMQ
+    1. **Message channels**
+        * connects two queue managers via message channel agents (MCAs)
+        * unidirectional, only sent in one direction along the channel
+        * ...
+        * typical network protocol is TCP/IP
+    2. **MQI channels**
+        * connects a WebSphere MQ Client to a queue manager across a network
+        * bidirectional
+* For two-way messaging between queue managers, there are usually two symmetric pairs of message channels defined.
+* Channels are usually configured to start automatically when messages are available on the associated transmission queue. This feature uses _trigger_ attributes that are set on the transmission queue
+* When a WebSphere MQ cluster is in use, not necessary to manually define the channels
+* **Listeners**
+    * Listeners are programs that wait for inbound network connection requests, and then start the appropriate channel to handle the communication
+    * All queue managers need at least one listener running if they are going to recive messages or client connections.
+    * standard configuration is to have a TCP/IP listener waiting for connections on port 1414.
+    * if multiple queue managers are running on the same system, they require individual listeners to be configured on different ports
