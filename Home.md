@@ -7,6 +7,7 @@
 #### Scala Tutorials
 
 * [Scala School](http://twitter.github.io/scala_school/index.html)
+* Blog on [parser combinator](http://henkelmann.eu/2011/01/13/an_introduction_to_scala_parser_combinators)
 
 #### Actors
 
