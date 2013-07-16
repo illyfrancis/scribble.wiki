@@ -22,3 +22,25 @@
 * Queue
 * Queue Manager
 * Queue Manager Cluster
+
+##### What about WebSphere Message Broker?
+
+#### MQ Primer
+
+##### Messages
+* Cosists of three parts
+    1. MQ message descriptor (MQMD)
+    2. Message properties (optional)
+    3. Message data - limited to 100MB
+
+##### WebSphere MQ objects
+1. Queues
+2. Channels
+3. Topics
+4. Queue Manager
+5. and more (there are 12 types of objects)
+
+* Objects have names up to 48 chars long (20 chars for channels) and case-sensitive
+* A queue called `queue.abc` is different from a queue called `QUEUE.ABC` - and both of these can be defined on a queue manager, but shouldn't because it's confusing.
+* Objects have attributes or properties that define the behaviour when they are used
+* Some objects have subtypes, which have different sets of props. e.g. the `CONNAME` is an attribute of `SENDER` channels but not of `RECEIVER` channel
