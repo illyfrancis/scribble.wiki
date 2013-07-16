@@ -33,14 +33,13 @@
     2. Message properties (optional)
     3. Message data - limited to 100MB
 
-##### WebSphere MQ objects
+#### WebSphere MQ objects
 * Example types:
     1. Queues
     2. Channels
     3. Topics
     4. Queue Manager
     5. and more (there are 12 types of objects)
-
 * Objects have names up to 48 chars long (20 chars for channels) and case-sensitive
 * A queue called `queue.abc` is different from a queue called `QUEUE.ABC` - and both of these can be defined on a queue manager, but shouldn't because it's confusing.
 * Objects have attributes or properties that define the behaviour when they are used
@@ -48,11 +47,29 @@
 
 ##### Queues
 * Types
-    * Local queue - only place where message are physically stored. all other queue types must be defined to point at a local queue
-    * Alias queue - a pointer to a local queue (usually) for convenience for a different applications to use diff names for the same real queue. Alias queue can be used as a pointer to a topic for publish/subscribe applications
-    * Remote queue - another type of pointer. the remote queue definition describes a queue on another queue manager. Application ***cannot*** read messages from remote queues
-    * Model queue - a template, can be used by an application to dynamically create a real queue. often used to create a unique queue for reply messages and then the queue is automatically deleted when the application ends.
-    * Dynamic queue - these queues are created by the process of opening a model queue. They are real queues but cannot be explicitly created through admin interfaces.
+    * **Local queue** - only place where message are physically stored. all other queue types must be defined to point at a local queue
+    * **Alias queue** - a pointer to a local queue (usually) for convenience for a different applications to use diff names for the same real queue. Alias queue can be used as a pointer to a topic for publish/subscribe applications
+    * **Remote queue** - another type of pointer. the remote queue definition describes a queue on another queue manager. Application ***cannot*** read messages from remote queues
+    * **Model queue** - a template, can be used by an application to dynamically create a real queue. often used to create a unique queue for reply messages and then the queue is automatically deleted when the application ends.
+    * **Dynamic queue** - these queues are created by the process of opening a model queue. They are real queues but cannot be explicitly created through admin interfaces.
         * Two types:
             1. _temporary dynamic queue_ (TDQ) - automatically deleted when the application that caused it to be created ends
             2. _permanent dynamic queue_ (PDQ) - survives the creating application and can be reused by another application
+* **No such thing** as _persistent queues_ or _non-persistent queues_ (with one exception)
+    * Queues can hold both persistent and non-persistent messages, although they have an attribute to define the default persistence value for messages put to them if the application does not explicitly set the value.
+    * Exception is TDQ that can only be used for non-persistent messages.
+* Special queues
+    * **Transmission queue** - is a local queue with the `USAGE(XMITQ)` attribute configured. a staging point for messages that are destined for a remote queue manager (read more)
+    * **Initiation queue** - a local queue to which the queue manager writes a _trigger message_ when certain conditions are met on another local queue
+    * **Dead-letter queue** 
+        - (DLQ) is usually defined when a queue manager is created. used for situations when a queue manager cannot deliver a message across a channel, some examples:
+            * destination queue is full
+            * destination queue does not exist
+            * message puts have been inhibited on the destination queue
+            * sender is not authorized to use the destination queue
+            * message is too large
+        - a queue manager has at most one DLQ
+        - if an application putting a message receives an error that indicates the output queue is full, the message is not put to a DLQ. the message is never accepted by the queue manager for processing (when would this happen?)
+    * **Event queue** - the queue manager generates event messages when certain things happen. E.g. when a queue is nearly full or when an application is not authorized to open a queue. These event messages are written to one of the predefined event queues and can then be processed by management tools. All event queues have similar names that indicate the type of event that is held there.
+        * `SYSTEM.ADMIN.QMGR.EVENT` or `SYSTEM.ADMIN.CHANNEL.EVENT` - examples of queue manager event queues
+    * **Cluster queue** - a local queue that is configured to advertise its existence withing a WebSphere MQ cluster. Applications can refer to this queue without needing any additional definitions and all the queue mangers in the cluster know how to route messages to it. Usually there are multiple cluster queues of the same name within the cluster.The sending queue manager selects which cluster queue to use based on a workload balancing algorithm
