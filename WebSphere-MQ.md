@@ -34,11 +34,12 @@
     3. Message data - limited to 100MB
 
 ##### WebSphere MQ objects
-1. Queues
-2. Channels
-3. Topics
-4. Queue Manager
-5. and more (there are 12 types of objects)
+* E.g.
+    1. Queues
+    2. Channels
+    3. Topics
+    4. Queue Manager
+    5. and more (there are 12 types of objects)
 
 * Objects have names up to 48 chars long (20 chars for channels) and case-sensitive
 * A queue called `queue.abc` is different from a queue called `QUEUE.ABC` - and both of these can be defined on a queue manager, but shouldn't because it's confusing.
