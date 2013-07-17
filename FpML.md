@@ -22,3 +22,8 @@
 * [Vendors list](http://www.fpml.org/tools/vendors/vendorlist.html) from FpML site
 
 ### [HandCoded](http://www.handcoded.com/) - check it out
+
+### Some discussions on Linkedin - http://www.linkedin.com/groups/Hello-all-I-have-just-3991848.S.112984167
+
+http://www.stephennimmo.com/generate-java-objects-for-fpml-using-jaxb-and-maven-the-easy-way/
+
