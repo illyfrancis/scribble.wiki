@@ -1,7 +1,7 @@
 ### Questions
 * What's the current business process?
     * for message capture
-        * assumption is Infomediary
+        * assumption is InfoM
     * manual process, via fax? receiving excel?
     * other than FpML what message format does the current process accept?
     * what securities/instruments/security types etc are being handled?
