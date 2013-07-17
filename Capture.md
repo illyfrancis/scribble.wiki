@@ -38,4 +38,9 @@ InfoM to support a new client?
 #### ???
 * XMLBeans - http://xmlbeans.apache.org/
     * [Getting started](http://xmlbeans.apache.org/docs/2.0.0/guide/conGettingStartedwithXMLBeans.html)
+* Notes on JAXB - http://stackoverflow.com/a/1362152
+    * JAXB reference implementation - https://jaxb.java.net/
+    * MOXy - http://www.eclipse.org/eclipselink/moxy.php
+    * JaxMe - no where to be seen
+
 * Java Bean to Java Bean mapper - http://dozer.sourceforge.net/
