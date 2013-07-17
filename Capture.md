@@ -42,5 +42,9 @@ InfoM to support a new client?
     * JAXB reference implementation - https://jaxb.java.net/
     * MOXy - http://www.eclipse.org/eclipselink/moxy.php
     * JaxMe - no where to be seen
-
+    * Spring O/X 
+        * http://static.springsource.org/spring/docs/current/spring-framework-reference/html/oxm.html
+        * http://static.springsource.org/spring-ws/site/reference/html/oxm.html
+        * [blog with example](http://united-coders.com/phillip-steffensen/spring-module-oxm-a-new-feature-of-spring-framework-30/) - OXM uses JAXB, XMLBeans etc underneath
+    * XStream ?
 * Java Bean to Java Bean mapper - http://dozer.sourceforge.net/
