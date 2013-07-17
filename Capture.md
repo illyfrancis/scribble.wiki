@@ -30,8 +30,12 @@ InfoM to support a new client?
 
 
 #### Parsers
-
 * http://supercsv.sourceforge.net/ (**Looks promising**)
 * [Apache Commons CSV](http://commons.apache.org/proper/commons-csv/)
 * http://code.google.com/p/jcsv/wiki/CSVReader
 * http://opencsv.sourceforge.net/
+
+#### ???
+* XMLBeans - http://xmlbeans.apache.org/
+    * [Getting started](http://xmlbeans.apache.org/docs/2.0.0/guide/conGettingStartedwithXMLBeans.html)
+* Java Bean to Java Bean mapper - http://dozer.sourceforge.net/
