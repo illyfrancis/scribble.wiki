@@ -26,3 +26,35 @@ In general, the first two determine the interface type, and the third tends to i
           +--------------+----------+
 
 ##### Multiset: unordered equality, can have dups
+* == Bag
+* use cases, 
+    * hand of cards, compare same hands
+    * are these Lists equal, ignoring order?
+    * histograms, what distinct tags am I using on my blog, and how many times do I use each one?
+
+##### Example code, before (36:07)
+
+    Map<String, Integer> tags
+      = new HashMap<String, Integer>();
+    for (BlogPost post : getAllBlogPosts()) {
+      for (String tag: post.getTags()) {
+        int value = tags.containsKey(tag) ? tags.get(tag) : 0;
+        tags.put(tag, value + 1);
+      }
+    }
+
+* distinct tags: `tags.keySet()`
+* count for "java" tag: `tags.containsKey("java") ? tags.get("java") : 0;`
+* total count: `// oh crap...`
+* Java tutorial shows proper way of doing this!!! (have a look)
+
+##### Example code, after(38:27)
+
+    Multiset<String> tags = HashMultiset.create();
+    for (BlogPost post : getAllBlogPosts()) {
+      tags.addAll(post.getTags())
+    }
+
+* distinct tags: `tags.elementSet();`
+* count for "java" tag: `tags.count("java")`
+* total count: `tags.size()`
