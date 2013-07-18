@@ -94,6 +94,21 @@ In general, the first two determine the interface type, and the third tends to i
 
 ### Part 2 (http://www.youtube.com/watch?v=9ni_KEkHfto)
 
-#### Multiset API (00:41)
+##### Multiset API (00:41)
 * Everything from collection plus
 * count, add, remove, setCount, etc
+
+##### Multiset implementations
+* ImmutableMultiset
+* HashMultiset
+* LinkedHashMultiset
+* TreeMultiset
+* EnumMultset
+* ConcurrentMultiset
+
+#### Multimaps
+
+##### Before
+
+  Map<Salesperson, List<Sale>> map = new HashMap<Salesperson, List<Sale>>();
+
