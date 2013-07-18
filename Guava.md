@@ -2,7 +2,8 @@
 
 ### [Part 1](http://www.youtube.com/watch?v=ZeO_J2OcHYM)
 
-* Immutable collections, instead of unmodifirable
+#### Immutable collections
+* use immutable collections, instead of unmodifirable
     * ImmuatableList, Set, SortedSet, Map, (SortedMap - oneday)
     * immutable vs unmodifiable
         * immutability guarantee, easier to use, faster, less memory
@@ -93,7 +94,6 @@ In general, the first two determine the interface type, and the third tends to i
 
 ### Part 2 (http://www.youtube.com/watch?v=9ni_KEkHfto)
 
-##### Multiset API (00:41)
-
+#### Multiset API (00:41)
 * Everything from collection plus
 * count, add, remove, setCount, etc
