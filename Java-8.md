@@ -1,5 +1,3 @@
-#### Java
-
 * Lambda
     * [presentation](http://www.youtube.com/watch?v=X2MtmIa7YSs) by Brian Goetz(?)
         * worth re-watching
