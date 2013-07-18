@@ -15,6 +15,15 @@ In general, the first two determine the interface type, and the third tends to i
 * Set: unordered equality, no dups
 * List: ordered equauality, can have dups
 
-    Ordered?
+##### Diagram (31:50)
+
+                     Ordered?
+                 Y             N
+    Dups? +--------------+----------+
+      Y   |   List       | Multiset |
+          +--------------+----------+
+      N   | (UniqueList) |  Set     |
+          +--------------+----------+
+ 
 
 ##### Multiset: unordered equality, can have dups
