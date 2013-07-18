@@ -58,3 +58,15 @@ In general, the first two determine the interface type, and the third tends to i
 * distinct tags: `tags.elementSet();`
 * count for "java" tag: `tags.count("java")`
 * total count: `tags.size()`
+
+##### Example, after after (40:10)
+
+* if need to remove/decrement? (Multiset supports it)
+* concurrency? (instead of locking the entire map, use ConcurrentMultiset)
+
+### Part 2 (http://www.youtube.com/watch?v=9ni_KEkHfto)
+
+##### Multiset API (00:41)
+
+* Everything from collection plus
+* count, add, remove, setCount, etc
