@@ -20,10 +20,9 @@
 * Progress/IONA - [some product info](http://documentation.progress.com/output/Iona/artix/data_services/3.8/user_guide/whgdata/whlstt82.htm#82)
 * Progress community site - [Atrix Data Services Product Doc](http://communities.progress.com/pcom/docs/DOC-105235)
 * [Vendors list](http://www.fpml.org/tools/vendors/vendorlist.html) from FpML site
+* [HandCoded](http://www.handcoded.com/) - check it out
 
-### [HandCoded](http://www.handcoded.com/) - check it out
-
-### Some discussions on Linkedin - http://www.linkedin.com/groups/Hello-all-I-have-just-3991848.S.112984167
-
-http://www.stephennimmo.com/generate-java-objects-for-fpml-using-jaxb-and-maven-the-easy-way/
+### Some Q & A on how to use FpML & JAXB etc
+* discussions on [Linkedin](http://www.linkedin.com/groups/Hello-all-I-have-just-3991848.S.112984167)
+* [blog](http://www.stephennimmo.com/generate-java-objects-for-fpml-using-jaxb-and-maven-the-easy-way/)
 
