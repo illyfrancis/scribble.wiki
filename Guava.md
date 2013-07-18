@@ -20,10 +20,9 @@ In general, the first two determine the interface type, and the third tends to i
                      Ordered?
                  Y             N
     Dups? +--------------+----------+
-      Y   |   List       | Multiset |
+      Y   |     List     | Multiset |
           +--------------+----------+
-      N   | (UniqueList) |  Set     |
+      N   | (UniqueList) |    Set   |
           +--------------+----------+
- 
 
 ##### Multiset: unordered equality, can have dups
