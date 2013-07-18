@@ -110,5 +110,30 @@ In general, the first two determine the interface type, and the third tends to i
 
 ##### Before
 
-  Map<Salesperson, List<Sale>> map = new HashMap<Salesperson, List<Sale>>();
+    Map<Salesperson, List<Sale>> map = new HashMap<Salesperson, List<Sale>>();
 
+    public void makeSale(Salesperson salesPerson, Sale sale) {
+      List<Sale> sales = map.get(salesPerson);
+      if (sales == null) {
+        sales = new ArrayList<Sale>();
+        map.put(salesPerson, sales);
+      }
+      sales.add(sale);
+    }
+
+##### with multimaps
+
+    Multimap<Salesperson, Sale> multimap = ArrayListMultimap.create();
+
+    public void void makeSale(Salesperson salesPerson, Sale sale) {
+      multimap.put(salesPerson, sale);
+    }
+
+* collection of key-value pairs (entries) like a Map except that keys don't have to be unique
+    `{a=1, a=2, b=3}`
+* or as Map use asMap() `{a=[1,2], b=[3]}`
+* get() view implements subtype, (13:44)
+* re-look 14:20, good example biggiest sale
+* view collections - Multimap has six: get(), keys(), keySet(), values(), entries(), asMap()
+
+* 19:06 - restart
