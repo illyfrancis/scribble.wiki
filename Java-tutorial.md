@@ -3,6 +3,15 @@
 
 #### Weak reference, WeakHashMap etc
 * [blog](https://weblogs.java.net/blog/enicholas/archive/2006/05/understanding_w.html)
+    * WeakReference
+    * WeakHashMap
+    * ReferenceQueue
+
+* Types of references
+    * Strong (regular)
+    * Soft
+    * Weak
+    * Phantom
 
 #### Dynamic Proxies
 * [Slide](http://www.slideshare.net/osoco/understanding-java-dynamic-proxies-14286900)
