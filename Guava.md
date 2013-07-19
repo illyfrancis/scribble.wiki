@@ -217,3 +217,17 @@ In general, the first two determine the interface type, and the third tends to i
 * These methods are LAZY!
    * backing iterators aren't accessed until needed
 
+***
+
+## Presso by an aussie [guy](http://www.youtube.com/watch?v=L8KlnzSnkmM) (not that good)
+
+### No more null
+* use Optional<T>
+
+####
+    class Person {
+      Optional<Color> getFavoriteColor();
+    }
+
+    Color colorToUse = person.getFavoriteColor().or(Blue)
+
