@@ -7,6 +7,7 @@
     * ImmuatableList, Set, SortedSet, Map, (SortedMap - oneday)
     * immutable vs unmodifiable
         * immutability guarantee, easier to use, faster, less memory
+* comparing to Collections.unmodifirableXXX with immutable (8:06)
 
 #### Examples
 * constant set using JDK (11:55)
