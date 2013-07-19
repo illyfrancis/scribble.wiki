@@ -1,6 +1,9 @@
 #### Stuff I forgotten
 * `ListIterator<E>`
 
+#### Weak reference, WeakHashMap etc
+* [blog](https://weblogs.java.net/blog/enicholas/archive/2006/05/understanding_w.html)
+
 #### Dynamic Proxies
 * [Slide](http://www.slideshare.net/osoco/understanding-java-dynamic-proxies-14286900)
     * with [Guava](http://code.google.com/p/guava-libraries/wiki/ReflectionExplained)
