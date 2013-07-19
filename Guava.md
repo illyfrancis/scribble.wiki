@@ -154,7 +154,7 @@ In general, the first two determine the interface type, and the third tends to i
 #### BiMap
 * aka, unique-values map, guarantees its values are unique as well as its keys
 * has inverse() view 
-    * ` bimap.inverse().inverse() == bimap
+    * ` bimap.inverse().inverse() == bimap`
 * stop creating two separate forward and backward Maps!
 
 #### ReferenceMap (21:39)
