@@ -136,4 +136,83 @@ In general, the first two determine the interface type, and the third tends to i
 * re-look 14:20, good example biggiest sale
 * view collections - Multimap has six: get(), keys(), keySet(), values(), entries(), asMap()
 
-* 19:06 - restart
+##### Multimap vs Map
+* Most Map methods are identical on Multimap
+    * size(), isEmpty()
+    * containsKey(), containsValue()
+    * put(), putAll()
+    * clear()
+    * values()
+* The others have analogues
+    * get() returns Collection<V> instead of V
+    * remove(K) becomes remove(K, V) and removeAll(K)
+    * keySet() becomes keys()(well, and and KeySet())
+    * entrySet() becomes entries()
+* And Multimap has a few new things
+    * containsEntry(), replaceValues()
+
+#### BiMap
+* aka, unique-values map, guarantees its values are unique as well as its keys
+* has inverse() view 
+    * ` bimap.inverse().inverse() == bimap
+* stop creating two separate forward and backward Maps!
+
+#### ReferenceMap (21:39)
+* when dealing with weak or soft refereces
+* a generalization of java.util.WeakHashMap
+* Nine possible combos:
+    * strong, weak, or soft keys
+    * strong, weak or soft values
+* fully concurrent
+    * implements ConcurrentMap
+    * cleanup done on GC Thread
+* and more...
+* used a lot for caching,
+    * when using strong reference, the object doesn't get gced? but weak reference does????? (24:00)
+
+#### Ordering class
+* Comparator is easy to implement but a pain to use
+* Ordering is Comparator++ (or RichComparator)
+
+`Ordering<String> caseless = Ordering.forComparator(String.CASE_INSENSITIVE_ORDER)`
+
+* Also there's method like min(iterable), max(iter), isIncreasing(iterable), sortedCopy(iterable), reverse()...
+
+#### Static factory methods
+
+##### Rather than we type
+
+    Multimap<String, Class<? extends Handler>> handlers =
+      new ArrayListMultimap<String, Class<? extends Handler>>();
+
+##### do this
+
+    Multimap<String, Class<? extends Handler>> handlers =
+      ArrayListMultimap.create();
+
+* also provided for JDK collections, like Lists, Sets, Maps
+* with overloads to accept Iterables to copy elements from
+
+#### Working with Iterator and Iterables
+* Collection is a good abstraction when all your data is in memory
+* Sometimes you want to process large amounts of data in a single pass
+* Implementing Collection is possible but cumbersome, and won't behave nicely
+* Iterator and Iterable are often all you need
+* GoogleCollection methods accept Iterator and Iterable whenever practical
+
+#### Iterators and Iterables classes
+* These classes have parallel APIs, one for Iterator and the other for Iterable
+
+#####
+    Iterable transform(Iterable, Function)
+    Iterable filter(Iterable, Predicate)
+    T find(Iterable<T>, Predicate)
+    Iterable concat(Iterable<Iterable>)
+    Iterable cycle(Iterable)
+    T getOnlyElement(Iterable<T>)
+    Iterable<T> reverse(List<T>)
+    ...
+
+* These methods are LAZY!
+   * backing iterators aren't accessed until needed
+
