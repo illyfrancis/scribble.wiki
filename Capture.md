@@ -48,3 +48,8 @@ InfoM to support a new client?
         * [blog with example](http://united-coders.com/phillip-steffensen/spring-module-oxm-a-new-feature-of-spring-framework-30/) - OXM uses JAXB, XMLBeans etc underneath
     * XStream ?
 * Java Bean to Java Bean mapper - http://dozer.sourceforge.net/
+
+### Resume 
+
+* http://www.devbistro.com/resumes/sabrock
+    * Bank of New York Mellon - WTX
