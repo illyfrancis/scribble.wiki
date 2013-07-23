@@ -12,6 +12,8 @@
         - the source systems may be an extension to existing component or a new sub-component implementing the rule/condition identified above
 * Remove reference to ETL
 
+Information missing on Mutual Funds
+
 ***
 
 #### Q's For BA
