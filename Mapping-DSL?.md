@@ -25,3 +25,10 @@
         contract.contractDate format should be "YYYY-MM-DD"
 
       )
+
+#### Enrich (only apply to normalized message?)
+
+    enrich security "InterestRateSwap"
+      of type "ContractCreated"
+      ... (// it's no longer client specific)
+
