@@ -12,3 +12,16 @@
         ...
         with contract.creditDefaultSwap
           productType to [[how to represent the RHS]]
+
+#### Validate a ContractCreated message
+
+    validate type "ContractCreated"
+      of security "InterestRateSwap"
+      for client "ABC" (
+        header must exist
+        contract must exist
+        ...
+        contract.header.identifier.effectiveDate format should be "YYYY-MM-DD"
+        contract.contractDate format should be "YYYY-MM-DD"
+
+      )
