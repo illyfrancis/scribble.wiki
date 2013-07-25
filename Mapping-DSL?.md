@@ -36,6 +36,10 @@
       of type "ContractCreated"
       ... (// it's no longer client specific)
 
+#### Or perhaps???
+
+* It doesn't make sense to configure enrichment, because it should be non-client specific. Almost treat it like there's only one predefined message and any validation and enrichment should/can be done in the code level.
+
 ### For CSV like messages
 
 * How would the message be structured?
