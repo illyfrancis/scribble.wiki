@@ -17,6 +17,17 @@
         with contract.creditDefaultSwap
           productType to [[how to represent the RHS]]
 
+what about repeating elements? How to represent the mapping? and how would the target message be represented?
+
+    <party id="party1">
+      <partyId>XYZBICXXX</partyId>
+      <partyName>XYZ Bank</partyName>
+    </party>
+    <party id="party2">
+      <partyId>ABCBICXXX</partyId>
+      <partyName>ABC Bank</partyName>
+    </party>
+
 #### Validate a ContractCreated message
 
     validate type "ContractCreated"
