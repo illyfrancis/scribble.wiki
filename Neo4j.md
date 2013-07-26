@@ -230,3 +230,16 @@ Dynamic relationship is useful when you don't know before. But if you do know us
 
 ### Language bindings
 * Jython, Scala, Erlang, C#, Ruby PHP, Groovy etc
+
+### There's more
+* Neo4j HA - Clustering mode with master slave replication
+* Neo4j Server with RESTFful API
+* Neo4j Spatial for "all nodes withing 20km"
+* Pretty webadmin including Gremlin and Cypher support
+* and more...
+
+### Three editions
+* Neo4j Community (GPL)
+* Neo4j Advanced (AGPL - commercially supported) - monitoring and management
+* Neo4j Enterprise (AGPL / commercially supported) - high availability clustering
+
