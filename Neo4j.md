@@ -243,3 +243,6 @@ Dynamic relationship is useful when you don't know before. But if you do know us
 * Neo4j Advanced (AGPL - commercially supported) - monitoring and management
 * Neo4j Enterprise (AGPL / commercially supported) - high availability clustering
 
+## From neo4j.org [???](http://vimeo.com/50787208)
+### ACL from Hell
+* Example Access Authorization (28:00)
