@@ -243,6 +243,20 @@ Dynamic relationship is useful when you don't know before. But if you do know us
 * Neo4j Advanced (AGPL - commercially supported) - monitoring and management
 * Neo4j Enterprise (AGPL / commercially supported) - high availability clustering
 
-## From neo4j.org [???](http://vimeo.com/50787208)
+## From neo4j.org [Graph DB 101](http://vimeo.com/50787208)
 ### ACL from Hell
 * Example Access Authorization (28:00)
+
+## For Bunnies
+
+### 5. How do graph databases perform?
+
+Good for read ops. Comparable to transactional, ACID compliant relational databases for write operations
+
+### 6. How do graph databases scale?
+
+* Vertical scalability for read and write operations
+    * adding more hardware will assure near-linear scalability of read/write ops
+* Horizontal scalability for read ops (not for writes)
+    * adding more nodes to a HA cluster will allow for more query throughput
+    * cache-sharding tech will allow for optimized read speed
