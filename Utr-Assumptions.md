@@ -86,3 +86,11 @@ Conversation with Barb
 * When to alert? - what is the condition?
 * How? Is it an UI?
 * How to set up?
+
+## Message creation
+
+* Generally speaking I assume that when the transaction record is created for account B/C there will be corresponding transaction created for account A and both of those transactions will flow through to RTCR
+* And I expect that each transaction records will hold the transaction reference id of the corresponding account's transaction
+    * For example, the transaction for Account B will hold the transaction reference id of the transaction for Account A 
+    * also the reverse is true, that is the transaction for Account A will hold the transaction reference id of the transaction for Account B
+* When both of the transactions (B/C and A) are known to UTR the inital UTR 1 message may be created
