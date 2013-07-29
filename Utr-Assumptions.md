@@ -11,7 +11,8 @@
     * transaction Id (in addition to unique RTCR Id)
     * associated transaction Id
         * this is the other leg of transactions
-    * related account number in full (11 digits)
+    * related account number (full 11 digits)
+* The transaction Ids are consistent in that if it is based on a particular system (e.g. SONIC etc) the associated transaction Id must be specified with the same system (e.g. SONIC) throughout.
 
 #### UAF?
 
