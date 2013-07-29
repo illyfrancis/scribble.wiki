@@ -6,7 +6,7 @@
 #### Transaction Id
 * The transaction Ids are consistent in its type
 * That is, if the transaction Id is based on a particular system's reference Id (e.g. SONIC etc) the associated transaction Id must be specified with the same system's reference Id (e.g. SONIC)
-* ???? how to specify this????
+* ???? how to specify this ????
 
 #### RTCR ?
 
@@ -47,3 +47,15 @@
 #### Other
 
 * Assume each UTR messages have distinct message type
+
+***
+
+### UTR messages
+
+#### UTR 2
+* Static database mentioned is managed and maintained external to UTR
+* The static database can determine the "contractual/actual" indicator from an account number with transaction type (RVP or DVP)
+* The transaction information from RTCR contains (corporate actions receivable/payable cash transaction)
+    * FX required indicator
+    * Withholding Agent indicator
+* R/P - Receivable/payable, it is the transaction created by action world for an income or reorg payment and the transactions will flow through to RTCR (confirmed by Barb R)
