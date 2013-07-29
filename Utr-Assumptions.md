@@ -9,7 +9,6 @@
 * ???? how to specify this ????
 
 #### RTCR ?
-
 * The source of the transaction information is RTCR and RTCR only
 * Each transaction records sourced from RTCR must have (in addition to other transaction information)
     * unique RTCR Id
@@ -21,7 +20,6 @@
     * that is, if the transaction Id is based on a particular system's reference Id (e.g. SONIC etc) the associated transaction Id must be specified with the same system's reference Id (e.g. SONIC)
 
 #### UAF?
-
 * Given an account number, UAF can determine if the account belongs to SEB client (should be extendable to accept client id???)
     * Need example??? 
         * Account A -> Yes, 
@@ -45,7 +43,6 @@
 * 
 
 #### Other
-
 * Assume each UTR messages have distinct message type
 
 ***
@@ -65,7 +62,27 @@ Conversation with Barb
     Q: For URT 5 Prov section, it appears there's no description for what to do 
        with the incoming message from SEB. Is this correct or has it been updated 
        since the last distribution of the document?
+
     A: no - no action is needed when a utr 5 prov is received - we already paid the 
        account - what i need to change here however is the comment at the end of the
        sentance - "and bbh can now settle..." - change to "and now bbh can consider 
        the transaction complete"
+
+***
+
+## From page 9
+
+### UI Requirements
+* Who are the users?
+* Level of ACL to manage?
+
+#### Assume ?
+* Further analysis and detailed requirement will be provided in due course
+
+### Alert/Monitoring
+* From BRD,
+    * Have an alert process to generate a warning if UTR 4 or UTR 4 PROV have been sent but UTR 5 or UTR 5 PROV have not been received
+* Who to alert?
+* When to alert? - what is the condition?
+* How? Is it an UI?
+* How to set up?
