@@ -51,7 +51,7 @@
 ***
 
 #### UTR 2 Flow
-* Static database mentioned is managed and maintained external to UTR
+* The static database described in BRD is managed and maintained external to UTR
 * The static database can determine the "contractual/actual" indicator from an account number with transaction type (RVP or DVP)
 * The transaction information from RTCR contains (corporate actions receivable/payable cash transaction)
     * FX required indicator
