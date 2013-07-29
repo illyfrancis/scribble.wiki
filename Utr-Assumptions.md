@@ -3,6 +3,11 @@
 
 ### Assumptions
 
+#### Transaction Id
+* The transaction Ids are consistent in its type
+* That is, if the transaction Id is based on a particular system's reference Id (e.g. SONIC etc) the associated transaction Id must be specified with the same system's reference Id (e.g. SONIC)
+* ???? how to specify this????
+
 #### RTCR ?
 
 * The source of the transaction information is RTCR and RTCR only
