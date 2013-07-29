@@ -15,7 +15,11 @@
 
 #### UAF?
 
-* Given an account number
+* Assumed that the following assumptions are provided as callable/executable procedures (NOT just some database tables containing these information that has to be interpreted by UTR)
+* Given an account number, UAF can determine if the account belongs to SEB client (should be extendable to accept client id???)
+    * Need example??? Account A -> Yes, Account B -> Yes, Account X -> No etc
+* Given an account number, UAF can indicate the account's "cash away" account types (A, B or C)
+* Given an account number, UAF can determine accounts 
 
 #### Other
 
