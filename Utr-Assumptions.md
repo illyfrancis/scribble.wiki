@@ -4,11 +4,12 @@
 ### Assumptions
 
 * The source of the transaction information is RTCR and RTCR only
-* Each transaction record sourced from RTCR must contain
-    * unique Id
+* Each transaction records sourced from RTCR must have (in addition to other transaction information)
+    * unique RTCR Id
     * transaction Id (in addition to unique Id of RTCR)
     * associated transaction Id
-    * account number it relates to
+        * this is the other leg of transactions
+    * related account number in full (11 digits)
 
 
 * Given an account number (
