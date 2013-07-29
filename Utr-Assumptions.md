@@ -12,15 +12,20 @@
     * associated transaction Id
         * this is the other leg of transactions
     * related account number (full 11 digits)
-* The transaction Ids are consistent in that if it is based on a particular system (e.g. SONIC etc) the associated transaction Id must be specified with the same system (e.g. SONIC) throughout.
+* The transaction Ids are consistent in that if it is based on a particular system's reference Id (e.g. SONIC etc) the associated transaction Id must be specified with the same system (e.g. SONIC)
 
 #### UAF?
 
-* Assumed that the following assumptions are provided as callable/executable procedures (NOT just some database tables containing these information that has to be interpreted by UTR)
 * Given an account number, UAF can determine if the account belongs to SEB client (should be extendable to accept client id???)
     * Need example??? Account A -> Yes, Account B -> Yes, Account X -> No etc
-* Given an account number, UAF can indicate the account's "cash away" account types (A, B or C)
-* Given an account number, UAF can determine accounts 
+* Given an account number, UAF can indicate the account types according to "cash away" types (e.g. A, B or C)
+* Given an account number, UAF can provide related "cash away" account number(s)
+    * For example, 
+        * Given account number of type A, UAF is expected to produce an account number for type B and/or account number for type C
+        * Given account number of type B, UAF is expected to produce an account number for type A
+        * Given account number of type C, UAF is expected to produce an account number for type A
+* Assumed that the preceding capabilities are provided as callable/executable functions (NOT just some database tables containing these information that has to be queried by UTR)
+* Assumed that the functions executes and performs according to NFR to be defined later
 
 #### Other
 
