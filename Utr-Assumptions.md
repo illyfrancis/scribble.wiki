@@ -57,3 +57,15 @@
     * FX required indicator
     * Withholding Agent indicator
 * R/P - Receivable/payable, it is the transaction created by action world for an income or reorg payment and the transactions will flow through to RTCR (confirmed by Barb R)
+
+#### UTR 5 Prov Flow
+
+Conversation with Barb
+
+    Q: For URT 5 Prov section, it appears there's no description for what to do 
+       with the incoming message from SEB. Is this correct or has it been updated 
+       since the last distribution of the document?
+    A: no - no action is needed when a utr 5 prov is received - we already paid the 
+       account - what i need to change here however is the comment at the end of the
+       sentance - "and bbh can now settle..." - change to "and now bbh can consider 
+       the transaction complete"
