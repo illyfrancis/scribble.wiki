@@ -1,5 +1,6 @@
 ### Need these questions answered
-* SEB Client Cash Account Number - derived from a UAF lookup
+1. SEB Client Cash Account Number - derived from a UAF lookup
+    * What is it?
     * What is the rule? Is it the L60 account number for A account?
 * Need to sort out transaction reference id and transaction type, along with source system
     * Confirm there are four types (verbatim)
@@ -70,6 +71,7 @@
 * The detail of the handling of provisional transaction **may** have an impact on the rest of the design
 
 #### UTR 1 Flow
+* The transactions will contain Account number in the form of head account (not L60)
 
 #### UTR 2 Flow
 * The static database described in BRD is managed and maintained external to UTR
