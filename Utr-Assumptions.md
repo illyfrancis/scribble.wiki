@@ -67,16 +67,16 @@
 
 #### UTR 5 Prov Flow
 
-Conversation with Barb
+Conversation with Barb on 29th July but this is no longer true...
 
-    Q: For URT 5 Prov section, it appears there's no description for what to do 
-       with the incoming message from SEB. Is this correct or has it been updated 
-       since the last distribution of the document?
-
-    A: no - no action is needed when a utr 5 prov is received - we already paid the 
-       account - what i need to change here however is the comment at the end of the
-       sentance - "and bbh can now settle..." - change to "and now bbh can consider 
-       the transaction complete"
+> Q: For URT 5 Prov section, it appears there's no description for what to do 
+>    with the incoming message from SEB. Is this correct or has it been updated 
+>    since the last distribution of the document?
+>
+> A: no - no action is needed when a utr 5 prov is received - we already paid the 
+>    account - what i need to change here however is the comment at the end of the
+>    sentance - "and bbh can now settle..." - change to "and now bbh can consider 
+>    the transaction complete"
 
 ## From page 9
 
