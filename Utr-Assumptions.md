@@ -11,6 +11,8 @@
 * If I assume, mutual funds transactions contain ids related to MF system, then the FX information that flows through in UTR2 and subsequent flows must also contain the same id, so that it can identify the same transaction
 * The corporate actions r/p should contain FX required indicator in the transaction itself so the MF system or the FX Away system's message shouldn't interfere 
 * Lastly, if we assume, the other cash transactions (no MF, no CorpActions) contained sonic reference id, we expect the FX AWay message should contain the same sonic reference id
+* We assume the account number to be contained within the transaction (in RTCR), need to confirm if it'll always be for type A, B or C (Head account) and never L60.
+* Confirm we're not expected to map from L60 to Head account etc and all transactions will consistently contain header accounts
 
 ### Re-list assumptions from BRD
 * Need to list them out, just in case BRD changes later
