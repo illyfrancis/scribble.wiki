@@ -1,3 +1,7 @@
+### Need these questions answered
+* SEB Client Cash Account Number - derived from a UAF lookup
+    * What is the rule? Is it the L60 account number for A account?
+
 ### Re-list assumptions from BRD
 * Need to list them out, just in case BRD changes later
 
