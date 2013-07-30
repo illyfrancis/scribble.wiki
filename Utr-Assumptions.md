@@ -101,9 +101,10 @@ Conversation with Barb
     * also the reverse is true, that is the transaction for Account A will hold the transaction reference id of the transaction for Account B
 * When both of the transactions (B/C and A) are known to UTR the inital UTR 1 message may be created
 
-***
+## External dependencies
+* Availability of MQ resources
 
-### Assumptions on NFR (lowest priority)
+## Assumptions on NFR (lowest priority)
 * Transaction volume
 * the number of SEB's clients, or the number accounts for SEB's business
 * For capacity estimates/planning etc
