@@ -47,8 +47,6 @@
     * have distinct message types for each UTR1, 2, etc
     * or just one?
 
-***
-
 #### Posting of Provisional Cash Transaction
 * As of 1 Aug, the requirements are still under discussion from the business
 * The detail of the handling of provisional transaction **may** have an impact on the rest of the design
@@ -76,8 +74,6 @@ Conversation with Barb
        sentance - "and bbh can now settle..." - change to "and now bbh can consider 
        the transaction complete"
 
-***
-
 ## From page 9
 
 ### UI Requirements
@@ -95,6 +91,8 @@ Conversation with Barb
 * How? Is it an UI?
 * How to set up?
 
+#
+
 ## Message creation
 
 * Generally speaking I assume that when the transaction record is created for account B/C there will be corresponding transaction created for account A and both of those transactions will flow through to RTCR
@@ -102,3 +100,12 @@ Conversation with Barb
     * For example, the transaction for Account B will hold the transaction reference id of the transaction for Account A 
     * also the reverse is true, that is the transaction for Account A will hold the transaction reference id of the transaction for Account B
 * When both of the transactions (B/C and A) are known to UTR the inital UTR 1 message may be created
+
+***
+
+### Assumptions on NFR (lowest priority)
+* Transaction volume
+* the number of SEB's clients, or the number accounts for SEB's business
+* For capacity estimates/planning etc
+    * Redundancy
+* Latency and throughput requirements
