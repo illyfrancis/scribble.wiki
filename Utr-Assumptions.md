@@ -16,6 +16,8 @@
 
 ### Re-list assumptions from BRD
 * Need to list them out, just in case BRD changes later
+* Also confirm that:
+    * there are other "examples" of TP and how the accounts and txns are working through out with other systems some of which are outdated and contains contradicting examples (e.g. that URT 5 message is sent back to UTR from Informediary) but those documents are treated as supporting material and we are only taking the BRD as the source of truth. Therefore if there are any requirements that are not listed in BRD, those shall not be considered true requirement even if something contrary to the BRD is mentioned in these other documents.
 
 ### Assumptions
 
