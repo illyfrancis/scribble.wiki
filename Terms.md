@@ -78,3 +78,8 @@
 * Market identification code - [ISO 10383](http://www.iso15022.org/MIC/homepageMIC.htm)
 * Codes for exchanges and market identification, looks like ` **** `
 
+##### Transaction Status
+* RVP - receive versus payment
+    * A settlement procedure in which an institutional sell order is accompanied by the requirement that cash only be accepted in exchange for delivery upon settlement of the financial transaction. Receive versus payment provisions arose when institutions were prohibited from paying money for securities until they held the securities and they were in negotiable form. 
+* DVP - delivery versus payment
+    * A securities industry settlement procedure in which the buyer's payment for securities is due at the time of delivery. Delivery versus payment (DVP) is a settlement system that stipulates that cash payment must be made prior to or simultaneously with the delivery of the security. Delivery versus payment is from the buyer's perspective; from the seller's perspective, this system is called receive versus payment (RVP). DVP/RVP requirements arose as a result of institutions being prohibited from paying money for securities before the securities were held in negotiable form. 
