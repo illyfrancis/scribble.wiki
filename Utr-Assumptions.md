@@ -1,7 +1,16 @@
 ### Need these questions answered
 * SEB Client Cash Account Number - derived from a UAF lookup
-
-> What is the rule? Is it the L60 account number for A account?
+    * What is the rule? Is it the L60 account number for A account?
+* Need to sort out transaction reference id and transaction type, along with source system
+    * Confirm there are four types (verbatim)
+        * aw_action_type_cde - I think it refers to ActionWorld hence corporate actions
+        * tcs_tran_type - No idea, could it be sonic?
+        * fx_tran_type - from FX Away
+        * gfts_tran_typ - I think it should say gtps but just a guess
+    * Where is a system for mutual funds?
+* If I assume, mutual funds transactions contain ids related to MF system, then the FX information that flows through in UTR2 and subsequent flows must also contain the same id, so that it can identify the same transaction
+* The corporate actions r/p should contain FX required indicator in the transaction itself so the MF system or the FX Away system's message shouldn't interfere 
+* Lastly, if we assume, the other cash transactions (no MF, no CorpActions) contained sonic reference id, we expect the FX AWay message should contain the same sonic reference id
 
 ### Re-list assumptions from BRD
 * Need to list them out, just in case BRD changes later
