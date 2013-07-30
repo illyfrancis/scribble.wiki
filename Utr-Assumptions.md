@@ -42,10 +42,18 @@
 #### MFPS
 * 
 
-#### Other
-* Assume each UTR messages have distinct message type
+#### UTR Message Types
+* Need guidance on UTR message type
+    * have distinct message types for each UTR1, 2, etc
+    * or just one?
 
 ***
+
+#### Posting of Provisional Cash Transaction
+* As of 1 Aug, the requirements are still under discussion from the business
+* The detail of the handling of provisional transaction **may** have an impact on the rest of the design
+
+#### UTR 1 Flow
 
 #### UTR 2 Flow
 * The static database described in BRD is managed and maintained external to UTR
