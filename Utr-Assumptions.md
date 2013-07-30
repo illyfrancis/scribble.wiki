@@ -1,5 +1,5 @@
-### List assumptions as per BRD
-* Need to list them out, just in case BRD changes
+### Re-list assumptions from BRD
+* Need to list them out, just in case BRD changes later
 
 ### Assumptions
 
