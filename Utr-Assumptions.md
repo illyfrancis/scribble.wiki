@@ -71,12 +71,25 @@
 * The detail of the handling of provisional transaction **may** have an impact on the rest of the design
 
 #### UTR 1 Flow
+##### Questions
+1. SEB Client Cash Account Number - derived from a UAF lookup
+    * What is it?
+
+##### Assumptions
 * The transactions will contain Account number in the form of head account (not L60)
+* when the output message include account number, it will always be in head account form
 
 #### UTR 2 Flow
+
+##### Questions
+* A contractual/actual indicator exists... 
+    * why do this in UTR2? why not in UTR1?
+
+##### Assumptions
 * The static database described in BRD is managed and maintained external to UTR
 * The static database can determine the "contractual/actual" indicator from an account number with transaction type (RVP or DVP)
 * The transaction information from RTCR contains (corporate actions receivable/payable cash transaction)
+    * the same transaction id as the transactions caused UTR 1
     * FX required indicator
     * Withholding Agent indicator
 * R/P - Receivable/payable, it is the transaction created by action world for an income or reorg payment and the transactions will flow through to RTCR (confirmed by Barb R)
