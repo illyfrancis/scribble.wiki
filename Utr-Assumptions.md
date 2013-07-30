@@ -22,18 +22,18 @@
 #### UAF?
 * Given an account number, UAF can determine if the account belongs to SEB client (should be extendable to accept client id???)
     * Need example??? 
-        * Account A -> Yes, 
-        * Account B -> Yes, 
-        * Account X -> No,
+        * A Account 101 -> Yes, 
+        * B Account 203 -> Yes, 
+        * Account 211 -> No,
         * etc
-* Given an account number, UAF can indicate the account types according to "cash away" types (e.g. A, B or C)
-* Given an account number, UAF can provide related "cash away" account number(s)
+* Given an account number, UAF can indicate the account types according to "cash-away" types (e.g. A, B or C)
+* Given an account number, UAF can provide related "cash-away" account number(s)
     * For example, 
-        * Given account number of type A, UAF is expected to produce an account number for type B and/or account number for type C
-        * Given account number of type B, UAF is expected to produce an account number for type A
-        * Given account number of type C, UAF is expected to produce an account number for type A
+        * Given account number of type A, UAF is expected to return an account number for type B and/or account number for type C
+        * Given account number of type B, UAF is expected to return an account number for type A
+        * Given account number of type C, UAF is expected to return an account number for type A
 * Assumed that the preceding capabilities are provided as callable/executable functions (NOT just some database tables containing these information that has to be queried by UTR)
-* Assumed that the functions executes and performs according to NFR to be defined later
+* Assumed that the functions executes and performs according to NFR where NFR is to be defined later
 
 #### FX Away
 * Each message sent from FX Away to UTR will contain associated transaction Id and account number
