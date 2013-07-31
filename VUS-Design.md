@@ -14,7 +14,7 @@ Or breakdown by type
 
 Capture design approach for each breakdown and success criteria?
 
-#### Core functions
+#### Core features
 * VUS Ref Id generation
     * ensuring uniqueness, durable with re-start
 
@@ -46,14 +46,14 @@ For each system identified, (may) need an adapter (or wraper?) with filter/trans
 Define the communication channel, queues, set up of MQ, and message types between systems.
 Concerned with message consuming and dispatch.
 
-#### 3.1. Client (i.e. SEB)
+#### Client (i.e. SEB)
 * Message transformation (is this really the concern of the integration layer? or should it be moved out/up to adapter?)
 
-#### 3.2. Reference data
+#### Reference data
 * UAF
 * Static database
 
-#### 3.3. Source systems / Upstream systems
+#### Source systems / Upstream systems
 * RTCR
 * FX Away
 * MFPS
@@ -61,11 +61,18 @@ Concerned with message consuming and dispatch.
 
 ### 4. Operational Concerns
 
-#### 4.1. Monitoring / Alerts
+#### Monitoring / Alerts
+* Defining alertable events
+    * Need to determine the criteria for raising alerts
+* Related to UI
 
-#### 4.2. Reporting (only in relation to VUS messages)
+#### Reporting (only in relation to VUS messages)
+* Identify the requirement and source system(s)
 
-#### 4.3. UI
+#### UI
+* Need further analysis on the requirements
+* ACL requirements
+    * Role based?
 
 ***
 
