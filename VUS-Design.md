@@ -53,7 +53,7 @@ There is one event sink which is to direct the output message to the client. Whe
 
 One of the additional responsibility here is the message transformation to the desired format according to the client's specification. The idea is the same message can be transformed and represented as an XML document or JSON etc. 
 
-In addition to the message format, the protocol and the transport with which the message is delivered may differ depending on the recipient. The specifics on these concerns however is managed by the [integration](VUS-design#4-integration)stream. 
+In addition to the message format, the protocol and the transport with which the message is delivered may differ depending on the recipient. The specifics on these concerns however is managed by the [integration](VUS-design#4-integration) stream. 
 
 > Q: Two options, 1) Transform then Route or 2) Route then Transform. Not sure which makes more sense atm.
 
