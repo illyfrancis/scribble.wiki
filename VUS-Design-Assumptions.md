@@ -29,6 +29,8 @@
 
 ## Reference Data / Static database
 
+### Determination of Actual vs Contractual
+
     enum TransactionType {
       RVP, DVP;
     }
@@ -38,3 +40,7 @@
     }
 
 * Q1: What if reference data cannot determine actual/contractual? i.e. is returning null or unknown acceptable?
+
+### Determination of FX Counterparty
+
+* Q: What's the input?
