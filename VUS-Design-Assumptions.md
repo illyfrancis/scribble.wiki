@@ -26,3 +26,15 @@
 * Q2: Can UAF return invalid account number? Exception or zero.
 * Q3: Should the function be able accept any type of account or just the account number of Type A?
 * Q4: What is the client account number type? Only numeric or contains alpha-numeric? The return type may need to be revised to String
+
+## Reference Data / Static database
+
+    enum TransactionType {
+      RVP, DVP;
+    }
+
+    interface ReferenceData {
+      boolean isContractual(int accountNumber, TransactionType txType);  // - Q1
+    }
+
+* Q1: What if reference data cannot determine actual/contractual? i.e. is returning null or unknown acceptable?
