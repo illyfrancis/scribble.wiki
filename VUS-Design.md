@@ -105,3 +105,8 @@ Concerned with message consumption and dispatch.
 ## Where to put these?
 * Handling message loss?
 * Exceptions?
+* What about tools selection decisions?
+    * Build tools, Maven or Gradle, Jenkins
+    * Testing framework
+    * GraphDB, MongoDB for reporting, Akka for managing state?
+    * Camel for EIP?
