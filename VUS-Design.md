@@ -80,9 +80,10 @@ Concerned with message consumption and dispatch.
 * MFPS
 * InfoM(?)
 
-### 4. Operational Concerns
+### 5. Operational Concerns
 
 #### Monitoring / Alerts
+* Need more detailed requirements
 * Defining alertable events
     * Need to determine the criteria for raising alerts
 * Related to UI
@@ -91,7 +92,7 @@ Concerned with message consumption and dispatch.
 * Identify the requirement and source system(s)
 
 #### UI
-* Need further analysis on the requirements
+* Need more detailed requirements
 * ACL requirements
     * Role based?
 
