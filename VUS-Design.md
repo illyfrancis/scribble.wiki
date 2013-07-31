@@ -2,6 +2,8 @@
 
 ### 1. Core Logic
 
+#### Approach
+
 Further breakdown by messages
 * VUS 1, 2 or .. 7
 
@@ -12,7 +14,11 @@ Or breakdown by type
 
 Capture design approach for each breakdown and success criteria?
 
-Concerns regarding NFR including:
+#### Core functions
+* VUS Ref Id generation
+    * ensuring uniqueness, durable with re-start
+
+#### Concerns regarding NFR including:
 * reliability
     * redundancy
     * durable message
