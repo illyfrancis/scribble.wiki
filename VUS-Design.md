@@ -83,6 +83,11 @@ Concerned with message consumption and dispatch.
 * FX Away
 * MFPS
 * InfoM(?)
+* SEB
+
+#### Destination systems
+* InfoM(?)
+* SEB
 
 ### 5. Operational Concerns
 
