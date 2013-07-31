@@ -1,6 +1,6 @@
 ## Streams
 
-With no specific order and dependencies, the overall VUS development effort can be categorized into multiple streams.
+With no specific order or dependencies, the overall VUS development effort can be broadly categorized into multiple streams.
 
 ### 1. Core Logic
 
