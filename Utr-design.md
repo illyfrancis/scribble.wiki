@@ -19,12 +19,26 @@ The source system involved are:
 * RTCR
 * FX Away
 * MFPS
-* Infom(?) - depends on UTR 5 handling
+* InfoM(?) - depends on UTR 5 handling
 
-For each system identified, (may) need an adapter (or wraper?) with filter/transformer. The actual integration with respective systems are the concern of the [next](Utr-design#3-integration).
+For each system identified, (may) need an adapter (or wraper?) with filter/transformer. The actual integration with respective systems are the concern of the [integration](Utr-design#3-integration) stream.
 
 ### 3. Integration
 
+Define the communication channel, queues, set up of MQ, and message types between systems.
+
+#### 3.1. Client (i.e. SEB)
+* Message transformation (is this really the concern of the integration layer? or should it be moved out/up to adapter?)
+
+#### 3.2. Reference data
+* UAF
+* Static database
+
+#### 3.3. Source systems / Upstream systems
+* RTCR
+* FX Away
+* MFPS
+* InfoM(?)
 
 ***
 
