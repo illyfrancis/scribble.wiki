@@ -33,7 +33,8 @@ Capture design approach for each breakdown and success criteria?
 
 ### 2. Event Source Adapters
 
-Need to filter and/or transform each input data and supply that to the Core system. 
+Need to filter and/or transform each input data and supply that to the Core system. Preliminary level of validation on the received data/message may also be needed. And the rule to handle those validation failures. A general approach would be to direct the message to a separate queue for further assessment and analysis.
+
 The source system involved are:
 * RTCR
 * FX Away
