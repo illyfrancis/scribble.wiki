@@ -82,7 +82,7 @@ Concerned with message consumption and dispatch.
 
 ### 5. Operational Concerns
 
-> General question on this stream is that should this be handled consistently and possibly with one system for all P6 stream? If all sub-projects implement its own UI and monitoring solution in a disparate manner, there will be no consistency in its functions and operations, resulting in mixture of solutions for the operator.
+> General question on this stream is shouldn't this concern be handled consistently and possibly with one solution/system for all P6 stream? If all sub-projects implement its own UI and monitoring solution in a disparate manner, there will be no consistency in its functions and operations, resulting in mixture of procedures for the operator.
 
 > Instead, if the operational concerns are addressed as a separate sub-project whereby it defines a standard approach on how the errors are reported and alerts are raised etc (along with audit and logs), the other sub-projects (like VUS) can conform to it but it need not implement its own UI for it. (and managing users etc)
 
