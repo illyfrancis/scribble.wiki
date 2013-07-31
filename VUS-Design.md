@@ -55,6 +55,8 @@ One of the additional responsibility here is the message transformation to the d
 
 In addition to the message format, the protocol and the transport with which the message is delivered may differ depending on the recipient. The specifics on these concerns however is managed by the [integration](VUS-design#4-integration)stream. 
 
+> Q: Two options, 1) Transform then Route or 2) Route then Transform. Not sure which makes more sense atm.
+
 ### 4. Integration
 
 Define the communication channel, queues, set up of MQ, and message types between systems.
