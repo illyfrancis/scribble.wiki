@@ -3,7 +3,7 @@
 ### 1. Core Logic
 
 Further breakdown by messages
-* UTR 1, 2 or .. 7
+* VUS 1, 2 or .. 7
 
 Or breakdown by type
 * Trade transactions
@@ -31,9 +31,9 @@ The source system involved are:
 * RTCR
 * FX Away
 * MFPS
-* InfoM(?) - depends on UTR 5 handling
+* InfoM(?) - depends on VUS 5 handling
 
-For each system identified, (may) need an adapter (or wraper?) with filter/transformer. The actual integration with respective systems are the concern of the [integration](Utr-design#3-integration) stream.
+For each system identified, (may) need an adapter (or wraper?) with filter/transformer. The actual integration with respective systems are the concern of the [integration](VUS-design#3-integration) stream.
 
 ### 3. Integration
 
@@ -57,7 +57,7 @@ Concerned with message consuming and dispatch.
 
 #### 4.1. Monitoring / Alerts
 
-#### 4.2. Reporting (only in relation to UTR messages)
+#### 4.2. Reporting (only in relation to VUS messages)
 
 #### 4.3. UI
 
@@ -65,8 +65,8 @@ Concerned with message consuming and dispatch.
 
 #### Core
 
-* Generation of UTR ref id and mapping from tx id(s)
-* Creation and dispatch UTR messages to SEB
+* Generation of VUS ref id and mapping from tx id(s)
+* Creation and dispatch VUS messages to SEB
 
 #### Adapters
 
