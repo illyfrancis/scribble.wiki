@@ -38,6 +38,7 @@ For each system identified, (may) need an adapter (or wraper?) with filter/trans
 ### 3. Integration
 
 Define the communication channel, queues, set up of MQ, and message types between systems.
+Concerned with message consuming and dispatch.
 
 #### 3.1. Client (i.e. SEB)
 * Message transformation (is this really the concern of the integration layer? or should it be moved out/up to adapter?)
