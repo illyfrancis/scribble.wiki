@@ -17,8 +17,12 @@
 
       // precondition is the accountNumber input arg is account type A
       int getAccountNumberTypeC(int accountNumber);  // - Q2
+
+      // get client account number
+      int getClientAccountNumber(int accountNumberTypeA);  // - Q3, Q4
     }
 
-Q1: What if the type cannot be determined for the given account number? Exception or null.
-
-Q2: Can UAF return invalid account number? Exception or zero.
+* Q1: What if the type cannot be determined for the given account number? Exception or null.
+* Q2: Can UAF return invalid account number? Exception or zero.
+* Q3: Should the function be able accept any type of account or just the account number of Type A?
+* Q4: What is the client account number type? Only numeric or contains alpha-numeric? The return type may need to be revised to String
