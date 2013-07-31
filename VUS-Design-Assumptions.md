@@ -20,4 +20,5 @@
     }
 
 Q1: What if the type cannot be determined for the given account number? Exception or null.
+
 Q2: Can UAF return invalid account number? Exception or zero.
