@@ -44,10 +44,15 @@ For each system identified, (may) need an adapter (or wraper?) with filter/trans
 ### 3. Integration
 
 Define the communication channel, queues, set up of MQ, and message types between systems.
-Concerned with message consuming and dispatch.
+Concerned with message consumption and dispatch.
 
 #### Client (i.e. SEB)
 * Message transformation (is this really the concern of the integration layer? or should it be moved out/up to adapter?)
+* Defining the connectivity between VUS and the client
+* Design of Reply/Response (or Ack/Nack) paradigm
+* Consideration for durable messages and its implementation detail
+* Handling dead-letter queue
+* Concerned with system re-start
 
 #### Reference data
 * UAF
