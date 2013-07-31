@@ -12,6 +12,18 @@ Or breakdown by type
 
 Capture design approach for each breakdown and success criteria?
 
+Concerns regarding NFR including:
+* reliability
+    * redundancy
+    * durable message
+    * system recovery
+* capacity
+    * scalability - both horizontal and vertical
+    * on which component? core only?
+* performance
+    * what, where, how and when to measure?
+    * establish benchmark?
+
 ### 2. Event Source Adapters
 
 Need to filter and/or transform each input data and supply that to the Core system. 
