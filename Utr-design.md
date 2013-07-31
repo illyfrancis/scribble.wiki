@@ -40,6 +40,14 @@ Define the communication channel, queues, set up of MQ, and message types betwee
 * MFPS
 * InfoM(?)
 
+### 4. Operational Concerns
+
+#### 4.1. Monitoring / Alerts
+
+#### 4.2. Reporting (only in relation to UTR messages)
+
+#### 4.3. UI
+
 ***
 
 #### Core
