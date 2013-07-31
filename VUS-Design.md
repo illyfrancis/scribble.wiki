@@ -98,16 +98,6 @@ Concerned with message consumption and dispatch.
 
 ***
 
-#### Core
-
-* Generation of VUS ref id and mapping from tx id(s)
-* Creation and dispatch VUS messages to SEB
-
-#### Adapters
-
-***
-
-#### How to handle things?
-
-* Message loss?
-* Exception
+## Where to put these?
+* Handling message loss?
+* Exceptions?
