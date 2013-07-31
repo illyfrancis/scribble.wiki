@@ -62,9 +62,10 @@ In addition to the message format, the protocol and the transport with which the
 > Q: Two options, 1) Transform then Route or 2) Route then Transform. Not sure which makes more sense atm.
 
 ### 4. Integration
-
 Define the communication channel, queues, set up of MQ, and message types between systems.
 Concerned with message consumption and dispatch.
+
+Integration with reference data. (expand this?)
 
 #### Client (i.e. SEB)
 * Message transformation (is this really the concern of the integration layer? or should it be moved out/up to adapter?)
