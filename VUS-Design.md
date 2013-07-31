@@ -2,7 +2,9 @@
 
 With no specific order or dependencies, the overall VUS development effort can be broadly categorized into multiple streams.
 
-### 1. Core Logic
+### 1. VUS Core
+
+Determine VUS Core process logic.
 
 #### Approach
 
@@ -20,6 +22,7 @@ Capture design approach for each breakdown and success criteria?
 * Core logic design from previous plus...
 * VUS Ref Id generation
     * ensuring uniqueness, durable with re-start
+* Persistence and logs
 
 #### Concerns regarding NFR including:
 * reliability
