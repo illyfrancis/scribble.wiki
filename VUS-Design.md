@@ -45,7 +45,7 @@ The source system involved are:
 
 For each system identified, (may) need an adapter (or wraper?) with filter/transformer. The actual integration with respective systems are the concern of the [integration](VUS-design#4-integration) stream.
 
-### 3. Event Sink (???) - (or Router?)
+### 3. Router and Event Sink (???)
 
 There is one event sink which is to direct the output message to the client. When there's only one client the need for having the sink concept may be an overkill but when there're multiple clients the logic of determining who to send the message/data to (i.e. routing) becomes non-trivial.
 
