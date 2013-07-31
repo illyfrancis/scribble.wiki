@@ -15,6 +15,7 @@ Or breakdown by type
 Capture design approach for each breakdown and success criteria?
 
 #### Core features
+* Core logic design from previous plus...
 * VUS Ref Id generation
     * ensuring uniqueness, durable with re-start
 
