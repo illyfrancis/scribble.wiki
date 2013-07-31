@@ -45,6 +45,7 @@ The source system involved are:
 * FX Away
 * MFPS
 * InfoM(?) - depends on VUS 5 handling
+* SEB - for VUS 5 & 5 Prov handling
 
 For each system identified, (may) need an adapter (or wraper?) with filter/transformer. The actual integration with respective systems are the concern of the [integration](VUS-design#4-integration) stream.
 
