@@ -41,9 +41,19 @@ The source system involved are:
 * MFPS
 * InfoM(?) - depends on VUS 5 handling
 
-For each system identified, (may) need an adapter (or wraper?) with filter/transformer. The actual integration with respective systems are the concern of the [integration](VUS-design#3-integration) stream.
+For each system identified, (may) need an adapter (or wraper?) with filter/transformer. The actual integration with respective systems are the concern of the [integration](VUS-design#4-integration) stream.
 
-### 3. Integration
+### 3. Event Sink (???) - (or Router?)
+
+There is one event sink which is to direct the output message to the client. When there's only one client the need for having the sink concept may be an overkill but when there're multiple clients the logic of determining who to send the message/data to (i.e. routing) becomes non-trivial.
+
+> Is this really needed? To have define a distinct sink vs. having it defined within the core system?
+
+One of the additional responsibility here is the message transformation to the desired format according to the client's specification. The idea is the same message can be transformed and represented as an XML document or JSON etc. 
+
+In addition to the message format, the protocol and the transport with which the message is delivered may differ depending on the recipient. The specifics on these concerns however is managed by the [integration](VUS-design#4-integration)stream. 
+
+### 4. Integration
 
 Define the communication channel, queues, set up of MQ, and message types between systems.
 Concerned with message consumption and dispatch.
