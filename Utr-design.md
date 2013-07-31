@@ -21,7 +21,7 @@ The source system involved are:
 * MFPS
 * Infom(?) - depends on UTR 5 handling
 
-For each system identified, (may) need an adapter (or wraper?) with filter/transformer. The actual integration with respective systems are the concern of the [next][Utr-design#3-integration].
+For each system identified, (may) need an adapter (or wraper?) with filter/transformer. The actual integration with respective systems are the concern of the [next](Utr-design#3-integration).
 
 ### 3. Integration
 
