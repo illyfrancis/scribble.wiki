@@ -1,4 +1,4 @@
-## Work Streams
+## Streams
 
 ### 1. Core Logic
 
