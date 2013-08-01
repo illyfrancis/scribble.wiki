@@ -24,6 +24,7 @@
 
 * Q1: What if the type cannot be determined for the given account number? Exception or null.
 * Q2: Can UAF return invalid account number? Exception or zero.
+* Q2: Think about if it can return B or C, i.e. confirm there can only be B or C for A (not both B & C)
 * Q3: Should the function be able accept any type of account or just the account number of Type A?
 * Q4: What is the client account number type? Only numeric or contains alpha-numeric? The return type may need to be revised to String
 
