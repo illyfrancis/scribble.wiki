@@ -127,10 +127,11 @@ Integration with reference data. (expand this?)
 
 ## Things to think about and resolve
 
-* Come up with use cases (user stories) for finding/querying things, where things might refer to transactions, vus message, accounts etc
-* From that, think about state transition and correlate to how it might be implemented in terms of:
+* Come up with use cases (user stories) for finding/querying things, where things might refer to the domain objects such as transactions, vus message, accounts etc
+* From that, think about state transition and correlate to how it might be described in the context of:
     1. actor (akka)
     2. graph (neo)
     3. rel db
+    4. or POJO (without actor)
 * Think about how to connect the dots. i.e. there's integration piece but how to funnel that to the start of core process in efficient and non-blocking way?
-    * What's the right tool for the job? Akka and Camel for these? Or do we even need to think about at this point?
+    * What's the right tool for the job? Akka and Camel for these? Or do we even need to think about at this point? Is this just the concern of message endpoints?
