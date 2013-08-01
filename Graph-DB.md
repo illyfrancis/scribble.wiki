@@ -10,9 +10,9 @@
 ### Graph Modeling Principles
 1. Embrace the paradigm
     * Use the building blocks
-        * Node, relationship
+        * Node, relationship, property
     * Anti-pattern
-        * Rich properties
+        * Rich properties -> instead normalize nodes
 2. Nodes for Identity (37:00)
     * break out separate concepts
     * Property represents entity (I'm guessing it means turn the property into node(s))
