@@ -5,5 +5,5 @@
 * Core process design detail???
     * use of framework
 * Deployment diagram - ??? (defer)
-* HW requirements
+* HW requirements (defer)
 * NFR? concerns
