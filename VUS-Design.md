@@ -61,6 +61,9 @@ In addition to the message format, the protocol and the transport with which the
 
 > Q: Two options, 1) Transform then Route or 2) Route then Transform. Not sure which makes more sense atm.
 
+### 3.5 Reference data access ???
+* implementation of web service client (REST) or jdbc client (ETL)
+
 ### 4. Integration
 Define the communication channel, queues, (set up of MQ?), and message types between systems.
 Concerned with message consumption and dispatch on the end-points. Am I Referring to the Camel's `message endpoint` definition? What about the source then?
