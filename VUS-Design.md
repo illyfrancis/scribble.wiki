@@ -83,10 +83,11 @@ Integration with reference data. (expand this?)
 
 For either of these, there are a few integration options:
 
-1. via RESTful API
+1. via RESTful API (Preferred)
 * via message (slow and overkill?)
 * RPC (how?)
 * direct access to underlying data source (***NOT preferred***)
+* JCA (not relevant, we're not using JEE container)
 
 #### Source systems / Upstream systems
 * RTCR
