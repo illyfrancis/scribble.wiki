@@ -1,6 +1,6 @@
-## Streams
+## Components /or Streams
 
-With no specific order or dependencies, the overall VUS development effort can be broadly categorized into multiple streams.
+With no specific order or dependencies, the overall VUS development effort can be broadly categorized into multiple components/streams.
 
 ### 1. VUS Core
 
@@ -62,8 +62,10 @@ In addition to the message format, the protocol and the transport with which the
 > Q: Two options, 1) Transform then Route or 2) Route then Transform. Not sure which makes more sense atm.
 
 ### 4. Integration
-Define the communication channel, queues, set up of MQ, and message types between systems.
-Concerned with message consumption and dispatch.
+Define the communication channel, queues, (set up of MQ?), and message types between systems.
+Concerned with message consumption and dispatch on the end-points. Am I Referring to the Camel's `message endpoint` definition? What about the source then?
+
+> 1. Set up of MQ should be an external task and it shouldn't be part of VUS. ???
 
 Integration with reference data. (expand this?)
 
@@ -120,3 +122,15 @@ Integration with reference data. (expand this?)
     * Testing framework
     * GraphDB, MongoDB for reporting, Akka for managing state?
     * Camel for EIP?
+
+***
+
+## Things to think about and resolve
+
+* Come up with use cases (user stories) for finding/querying things, where things might refer to transactions, vus message, accounts etc
+* From that, think about state transition and correlate to how it might be implemented in terms of:
+    1. actor (akka)
+    2. graph (neo)
+    3. rel db
+* Think about how to connect the dots. i.e. there's integration piece but how to funnel that to the start of core process in efficient and non-blocking way?
+    * What's the right tool for the job? Akka and Camel for these? Or do we even need to think about at this point?
