@@ -63,6 +63,7 @@ In addition to the message format, the protocol and the transport with which the
 
 ### 3.5 Reference data access ???
 * implementation of web service client (REST) or jdbc client (ETL)
+ and provide implementation as a service. (e.g. DualAccountService, ReferenceDataService)
 
 ### 4. Integration
 Define the communication channel, queues, (set up of MQ?), and message types between systems.
