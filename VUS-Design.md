@@ -85,8 +85,9 @@ For either of these, there are a few integration options:
 
 1. via RESTful API (Preferred)
 * via message (slow and overkill?)
-* RPC (how?)
+* replicate database for VUS use only
 * direct access to underlying data source (***NOT preferred***)
+* RPC (how?)
 * JCA (not relevant, we're not using JEE container)
 
 #### Source systems / Upstream systems
