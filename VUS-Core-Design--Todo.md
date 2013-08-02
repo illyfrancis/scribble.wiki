@@ -29,3 +29,4 @@
         * how to scale out if "embedded"? - I don't think it's possible so "server" mode is needed in that case?
 2. Try ActiveMQ set up
     * Installed and ran example code, producer and consumer
+        * according to [this](http://activemq.apache.org/examples.html)
