@@ -1,4 +1,4 @@
-## multiple thread access to the same persistence?
+## multiple threads access to the same persistence?
 
 ### Problem
 Assume there are two threads both start working with the same transaction Id. Also assume:
@@ -12,6 +12,9 @@ Assume there are two threads both start working with the same transaction Id. Al
 Either cases are not desirable, because:
 1. if the second thread fails to persists, the transaction it tried to process is lost unless there's more complex error handling is considered, which is not trivial and should be avoided
 2. if there are parallel VUS, TxnId etc, it breaks the fundamental assumptions with regards to transaction processing. The foundation of the process assumes there's one and only one TxnId node not multiple.
+
+### Challenges
+* How to simulate above problem?
 
 ### Resolution?
 None yet.
