@@ -19,3 +19,6 @@ Either cases are not desirable, because:
 ### Resolution?
 None yet.
 > Can the messages be routed according to its related transactionId? So basic idea is to force the processing of the messages with the same transaction id in the same thread to avoid above situation.
+
+What about a solution with the use of STM?
+> Don't know much about STM to consider at this point.
