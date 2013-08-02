@@ -10,7 +10,7 @@
 
 ### Backlog
 
-* Confirm thread model for both
+1. Confirm thread model for both
     * Camel (http://camel.apache.org/threading-model.html)
     * Akka
 * Set up Neo4j
