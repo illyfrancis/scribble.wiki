@@ -1,7 +1,6 @@
 ### Todo
 
-1. Finish Spring Data Neo4j chapter
-* Try ActiveMQ set up
+1. Try ActiveMQ set up
 * Camel to produce and consume messages with ActiveMQ
 * Set up Akka 
 * Point Camel to Akka with Akka-Camel
@@ -20,4 +19,12 @@
 
 ### Done
 
-* Nothing yet
+1. Finish Spring Data Neo4j chapter
+    * Need to consider if to use GraphDB
+    * Need to consider between Spring Data or direct
+    * Related to above, think about the use cases in terms of "object" model vs more "graphy" approach, i.e. is object-to-graph mapping a requirements?
+    * Consider Spring Data use without OG mapping. Is it possible to just use "Repository"? (I don't think so but not 100% sure)
+    * Think about transactions (JTA) in the context of non-application server
+    * Think about the use of "Live View" use, AspectJ adds more complexity?
+    * Weigh out the choice between "embedded" mode vs. "server" mode
+        * how to scale out if "embedded"? - I don't think it's possible so "server" mode is needed in that case?
