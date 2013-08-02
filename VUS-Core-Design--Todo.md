@@ -32,3 +32,4 @@
         * according to [this](http://activemq.apache.org/examples.html)
     * and checked out [web console](http://activemq.apache.org/web-console.html)
         * it also has nice descriptions on how to run the console for embedded activeMQ, which I think it'll be useful for integration tests
+    * also check out JMX, JConsole [description](http://activemq.apache.org/jmx.html)
