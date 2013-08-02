@@ -1,7 +1,6 @@
 ### Todo
 
-1. Try ActiveMQ set up
-* Camel to produce and consume messages with ActiveMQ
+1. Camel to produce and consume messages with ActiveMQ
 * Set up Akka 
 * Point Camel to Akka with Akka-Camel
 * Pass message from Client - [Camel endpoint] -> ActiveMQ -> [Camel enpoint] -> Akka
@@ -28,3 +27,5 @@
     * Think about the use of "Live View" use, AspectJ adds more complexity?
     * Weigh out the choice between "embedded" mode vs. "server" mode
         * how to scale out if "embedded"? - I don't think it's possible so "server" mode is needed in that case?
+2. Try ActiveMQ set up
+    * Installed and ran example code, producer and consumer
