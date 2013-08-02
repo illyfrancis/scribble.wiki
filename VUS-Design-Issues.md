@@ -14,7 +14,7 @@ Either cases are not desirable, because:
 2. if there are parallel VUS, TxnId etc, it breaks the fundamental assumptions with regards to transaction processing. The foundation of the process assumes there's one and only one TxnId node not multiple.
 
 ### Challenges
-* How to simulate above problem?
+* How to simulate above problem? Can a test be written for it?
 
 ### Resolution?
 None yet.
