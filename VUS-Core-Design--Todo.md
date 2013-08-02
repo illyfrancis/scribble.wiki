@@ -4,7 +4,8 @@
 * Set up Akka 
 * Point Camel to Akka with Akka-Camel
 * Pass message from Client - [Camel endpoint] -> ActiveMQ -> [Camel enpoint] -> Akka
-* Explore different setting with ActiveMQ producer/consumer example. e.g. try durable, reply to, etc - determine different categories by looking at the source code
+* Explore different setting with ActiveMQ producer/consumer example. e.g. try durable, reply to, etc - determine different categories by looking at the source code, also try ByteMessage instead of TextMessage
+    * I think the dicision on message body type needs to be a part of Integration stream (then the core assume what format?)
 
 ### Backlog
 
