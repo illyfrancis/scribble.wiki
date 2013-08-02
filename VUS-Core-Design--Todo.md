@@ -10,7 +10,7 @@
 ### Backlog
 
 * Confirm thread model for both
-    * Camel
+    * Camel (http://camel.apache.org/threading-model.html)
     * Akka
 * Set up Neo4j
 * Set up basic structure, try both server tool and program
