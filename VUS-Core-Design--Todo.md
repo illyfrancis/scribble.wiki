@@ -1,6 +1,7 @@
 ### Todo
 
-1. Camel to produce and consume messages with ActiveMQ
+1. Camel to consume messages off ActiveMQ produced with ActiveMQ example (producer)
+* configure multiple camel consumers in single vm to consume messages via ActiveMQ
 * Set up Akka 
 * Point Camel to Akka with Akka-Camel
 * Pass message from Client - [Camel endpoint] -> ActiveMQ -> [Camel enpoint] -> Akka
