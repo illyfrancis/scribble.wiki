@@ -4,6 +4,7 @@
 * Set up Akka 
 * Point Camel to Akka with Akka-Camel
 * Pass message from Client - [Camel endpoint] -> ActiveMQ -> [Camel enpoint] -> Akka
+* Explore different setting with ActiveMQ producer/consumer example. e.g. try durable etc
 
 ### Backlog
 
