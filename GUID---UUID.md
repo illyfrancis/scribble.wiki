@@ -11,7 +11,6 @@
     import java.util.UUID;
 
     UUID uuid = UUID.randomUUID();
-
     String randomUUIDString = uuid.toString();
 
 ### Concerns
