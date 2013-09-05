@@ -37,3 +37,6 @@
 #### Akka Essentials (Book)
 * [blog](http://www.akkaessentials.in/)
 
+#### Akka and JDBC
+
+* https://groups.google.com/forum/#!topic/akka-user/S5J1d5QuDk0
