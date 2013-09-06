@@ -12,6 +12,8 @@
 
 * [Rollback a message, IBM Developer Works](http://www.ibm.com/developerworks/websphere/library/techarticles/0803_titheridge/0803_titheridge.html)
 * [WebSphere 7 doc for setting up MDB](http://pic.dhe.ibm.com/infocenter/wasinfo/v7r0/index.jsp?topic=%2Fcom.ibm.websphere.nd.multiplatform.doc%2Finfo%2Fae%2Fae%2Fcmb_trans.html)
+* [Error handling, transaction, MQ etc - good post](http://tmielke.blogspot.com/2011/07/error-handling-in-camel-for-jms.html)
+
 ##### Random stuff
 * WMQ Queue Manager concept, is not avail in ActiveMQ - refer to [thread](http://activemq.2283324.n4.nabble.com/Queue-Manager-td2378416.html)
 * ActiveMQ broker is sort of equivalent
