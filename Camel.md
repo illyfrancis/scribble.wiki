@@ -221,3 +221,28 @@ A wire tap is a fixed recipient list that sends a copy of message traveling from
 The code sends a copy of the exchange to the orderAudit queue, and the original exchange continues on through the route. Camel doesn't wait for a response from the wire tap because the wire tap sets the message exchange pattern (MEP) to `InOnly`. This means that the message will be sent to the `orderAudit` queue in a fire-and-forget fashion - it won't wait for a reply.
 
 > Wire tap is useful monitoring tool but Camel provides more powerful tracing and auditing tools - chapter 12.
+
+## Data Transformation
+
+Definitions - `data transformation` covers two types of transformation:
+
+* Data format transformation - the data format of the message body is transformed from one form to another. E.g. CSV record is formatted as XML
+* Data type transformation - the data type of the message body is transformed from one type to another. E.g. `java.lang.String` is transformed into a `javax.jms.TextMessage`.
+
+### Using the content enricher EIP
+
+In the content enricher EIP, an existing message has data added to it from another source.
+
+Two type:
+
+* Poll enricher (`pollEnrich`)
+* Enrich (use it for enriching the current message with the reply from a web service call.)
+
+Need to know about `AggregationStrategy` and need to implement `aggregate` method to be used with enrichment.
+
+### Transforming XML with object marshaling
+
+* Using XStream
+    * marshal / unmarshal - quite simple, need to include xstream.jar
+* Using JAXB
+    * need to do more work, need to annotate Java
