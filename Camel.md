@@ -188,3 +188,36 @@ When using the Spring CamelContext:
 * Tracer and delay mechanisms - chapter 12
 * Custom class resolvers, tracing, fault handling and startup - chapter 13
 * configuration of interceptors - chapter 6
+
+### Routing and EIP
+
+* Content-based router
+* Message filters
+* Multicasting
+    * `from("jms:xmlOrders").multicast().to("jms:accounting", "jms:production");` - sequential
+    * Parallel multicasting - `from("jms:xmlOrders").multicast().parallelProcessing().to("jms"accounting", "jms:production");`
+* Using recipient lists
+
+### Way to inspect messages as they're flowing through the route
+
+Rather than waiting until they reach the end. Use wire tap.
+
+### Using the wireTap method
+
+Instead of using a processor to inspect incoming message, use wire tap EIP.
+
+A wire tap is a fixed recipient list that sends a copy of message traveling from a source to a destination to a secondary destination.
+
+    from("jms:incomingOrders")
+    .wireTap("jms:orderAudit")
+    .choice()
+      .when(header("CamelFileName").endsWith(".xml"))
+        .to("jms:xmlOrders")
+      .when(header("CamelFileName").regex("^.*(csv|csl)$"))
+        .to("jms:csvOrders")
+      .otherwise()
+        .to("jms:badOrders");
+
+The code sends a copy of the exchange to the orderAudit queue, and the original exchange continues on through the route. Camel doesn't wait for a response from the wire tap because the wire tap sets the message exchange pattern (MEP) to `InOnly`. This means that the message will be sent to the `orderAudit` queue in a fire-and-forget fashion - it won't wait for a reply.
+
+> Wire tap is useful monitoring tool but Camel provides more powerful tracing and auditing tools - chapter 12.
