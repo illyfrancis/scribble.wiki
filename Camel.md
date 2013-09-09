@@ -125,3 +125,39 @@ JMS also provides a `ConnectionFactory` that clients (like Camel) can use to cre
 
 ### How to configure Camel to use a JMS provider
 
+Refer to chapter 2.2.2 in Camel in Action but in essence:
+
+* Need a specific `ConnectionFactory` and configure Camel's JMS component with it
+
+E.g. for ActiveMQ use `ActiveMQConnectionFactory` like
+
+    ConnectionFactory cf = new ActiveMQConnectionFactory("vm://localhost");
+
+* The `vm://localhost` URI means you should connect to an embedded broker named "localhost" running inside the current JVM. but in production, connect to a broker that's already running. and
+
+* Use connection pooling for connecting to a JMS broker (see chapter 7)
+
+### RouteBuilder in Java
+
+    import org.apache.camel.builder.RouteBuilder;
+    class MyRouteBuilder extends RouteBuilder {
+      public void configure() throws Exception {
+        ...
+      }
+    }
+
+Then
+
+    CamelContext context = new DefaultCamelContext();
+    context.addRoutes(new MyRouteBuilder());
+
+or
+
+    CamelContext conext = new DefaultCamelContext();
+    context.addRoutes(new RouteBuilder() {
+      public void configure() throws Exception {
+        ...
+      }
+    });
+
+And within the `configure` method, define the routes using the Java DSL.
