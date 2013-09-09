@@ -114,3 +114,14 @@ E.g. TCP/IP port, JMS queue
 Synchronous receiver in EIP.
 
 E.g. FTP server (?), File, email transports all use scheduled polling consumers.
+
+### JMS Basics
+
+In JMS, message consumers and producers talk to one another through an intermediary - JMS destination. A destination can be either a queue or a topic.
+
+Queues are point-to-point, where each message has only one consumer. Topics operate on a publish/subscribe scheme; a single message may be delivered to many consumers if they have subscribed to the topic.
+
+JMS also provides a `ConnectionFactory` that clients (like Camel) can use to create a connection with a JMS provider. JMS providers are usually referred to as brokers because they manage the communication between a message producer and a message consumer.
+
+### How to configure Camel to use a JMS provider
+
