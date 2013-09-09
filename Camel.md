@@ -161,3 +161,30 @@ or
     });
 
 And within the `configure` method, define the routes using the Java DSL.
+
+### TypeConverter
+
+In Chapter 3.
+
+### Processor
+
+Use Processor to inspect an exchange in pipeline.
+
+    from("ftp://...").process(new Processor() {
+      public void process(Exchange exchange) throws Exception {
+        System.out.println("Downloading " + exchange.getIn().getHeader("CanelFileName"));
+      }
+    }).to("jms:incomingOrders");
+
+### Spring DSL
+
+Refer to 2.4.2. Also note of maven goal `mvn camel:run`. Refer to [this](http://camel.apache.org/camel-run-maven-goal.html)
+
+### Refer to advanced configuration options
+
+When using the Spring CamelContext:
+
+* Pluggable bean registries - chapter 4
+* Tracer and delay mechanisms - chapter 12
+* Custom class resolvers, tracing, fault handling and startup - chapter 13
+* configuration of interceptors - chapter 6
