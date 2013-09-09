@@ -2,9 +2,42 @@
 * Blog discussing the use of [aggregator](http://tmielke.blogspot.com/2009/01/using-camel-aggregator-correctly.html)
 * [Comparison to Spring Integration](http://stackoverflow.com/questions/3034054/when-to-use-spring-integration-vs-camel)
 
-## Basic info
+# Basic info
 
-### Overview
+## Message model
+
+Two abstractions:
+
+1. Message (`org.apache.camel.Message`)
+2. Exchange ('org.apache.camel.Exchange')
+
+### Message
+
+Three parts:
+
+* Headers
+* Attachments
+* Body
+
+During routing, messages are contained in an exchange
+
+### Exchange
+
+An *exchange* in Camel is the message's container during routing. An exchange also provides support for the various types of interactions between systems, aka message exchange patterns (MEPs). MEPs are used to differentiate between one-way and request-response messaging styles.
+
+* `InOnly` - a one-way message (aka an `Event` message)
+* `InOut` - a request-response message
+
+A Camel exchange has:
+
+* ID (exchange ID)
+* MEP
+* Exception
+* Properties - similar to message headers, but they last for the duration of the entire exchange. (read up a bit more)
+* In message - input message, the in message contains the request message
+* Out message - optional message that only exists if the MEP is `InOut`. The out message contains the reply message
+
+## Overview
 
 Camel is composed of:
 * processors
@@ -46,35 +79,38 @@ An endpoint is the Camel abstraction that models the end of a channel through wh
 
 In Camel, you configure endpoints using URIs, such as `file:data/inbox?delay=5000`, and also refer to endpoints the same way.
 
-## Message model
+Endpoint URIs are divided into three parts:
 
-Two abstractions:
+    file:data/inbox?delay=5000
+    [1]:[2        ]?[3       ]
 
-1. Message (`org.apache.camel.Message`)
-2. Exchange ('org.apache.camel.Exchange')
+    scheme : context path ? options
 
-### Message
+Endpoint acts as a factory for creating consumers and producers that are capable of receiving and sending mesages to a particular endpoint.
 
-Three parts:
+### Producer
 
-* Headers
-* Attachments
-* Body
+A producer is the Camel abstraction that refers to an entity capable of creating and sending a message to an endpoint.
 
-During routing, messages are contained in an exchange
+When a message needs to be sent to an endpoint, the producer will create an exchange and populate it with data compatible with that particular endpoint. E.g. a `FileProducer` will write the message body to a file. A `JmsProducer`, will map the Camel message to a `javax.jms.Message` before sending it to a JMS destination.
 
-### Exchange
+### Consumer
 
-An *exchange* in Camel is the message's container during routing. An exchange also provides support for the various types of interactions between systems, aka message exchange patterns (MEPs). MEPs are used to differentiate between one-way and request-response messaging styles.
+A consumer is the service that receives messages produced by a producer, wraps them in an exchange and sends them to be processed. Consumers are the source of the exchanges being routed in Camel.
 
-* `InOnly` - a one-way message (aka an `Event` message)
-* `InOut` - a request-response message
+Two types of consumers:
 
-A Camel exchange has:
+* Event-driven
+* Polling
 
-* ID (exchange ID)
-* MEP
-* Exception
-* Properties - similar to message headers, but they last for the duration of the entire exchange. (read up a bit more)
-* In message - input message, the in message contains the request message
-* Out message - optional message that only exists if the MEP is `InOut`. The out message contains the reply message
+#### Event-driven Consumer
+
+Asynchronous receiver in the EIP world.
+
+E.g. TCP/IP port, JMS queue
+
+#### Polling Consumer
+
+Synchronous receiver in EIP.
+
+E.g. FTP server (?), File, email transports all use scheduled polling consumers.
