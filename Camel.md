@@ -246,3 +246,14 @@ Need to know about `AggregationStrategy` and need to implement `aggregate` metho
     * marshal / unmarshal - quite simple, need to include xstream.jar
 * Using JAXB
     * need to do more work, need to annotate Java
+
+## In-memory messaging
+
+Three components:
+
+* Direct
+* SEDA (staged event-driven architecture)
+* VM
+
+The `direct` component is synchronous and both `SEDA` and `VM` are asynchronous. `SEDA` can be used for communication within a single `CamelContext` whereas `VM` component can be used for communication within a JVM, hence if you have two `CamelContext`s, you can send messages between them using the VM component.
+
