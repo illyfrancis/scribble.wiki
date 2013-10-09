@@ -11,3 +11,7 @@ http://publib.boulder.ibm.com/infocenter/ieduasst/v1r1m0/index.jsp?topic=/com.ib
 
 ### Download
 https://www.ibmdw.net/wasdev/downloads/websphere-application-server-liberty-profile/
+
+### Redbook (Liberty Profile Guide for developers)
+
+http://www.redbooks.ibm.com/redpieces/abstracts/sg248076.html?Open
