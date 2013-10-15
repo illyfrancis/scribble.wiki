@@ -5,3 +5,10 @@
 #### DCEVM
 - Alternative to JRebel
 - [Dynamic Code Evolution VM](http://ssw.jku.at/dcevm/)
+
+#### Jsoup
+
+#### CSRF 
+
+- https://www.owasp.org/index.php/Cross-Site_Request_Forgery_(CSRF)_Prevention_Cheat_Sheet
+- http://en.wikipedia.org/wiki/Cross-site_request_forgery
