@@ -4,10 +4,33 @@
 
 And the memory allocation in 32bit OS etc. Because JVM requires a contiguous memory, in 32bit OS the max VM heap allocation is usually 1.2G to 1.6G according to the blog. Although that's that the limitation of the VM. The alternative is to use 64bit OS.
 
+#### Swicth
+
+* `-Xms` : Sets the initial heap size for when the JVM starts.
+* `-Xmx` : Sets the maximum heap size.
+* `-Xmn` : Sets the size of the Young Generation.
+* `-XX:PermSize` : Sets the starting size of the Permanent Generation.
+* `-XX:MaxPermSize` : Sets the maximum size of the Permanent Generation
+
+The Xmx and permgen space are separate. [http://rimuhosting.com/knowledgebase/linux/java/-Xmx-settings]
+
+If you get `java.lang.OutOfMemoryError: PermGen`, increase pergen using XX:MaxPermSize like `-XX:MaxPermSize=128m`, the default is 64M.
+
+#### Out of memory errors
+
+http://www.kdgregory.com/index.php?page=java.outOfMemory
+
+Caused by:
+- Permgen (as above), which is separate from the 'main' heap
+- Thread allocation
+    - Exception in thread "main" java.lang.OutOfMemoryError: unable to create new native thread
+- and more refer to the blog
+
 ### Garbage collection
 
 - Visual Tutorial from Oracle
 - http://www.oracle.com/webfolder/technetwork/tutorials/obe/java/gc01/index.html#RequiredSoftware
+
 
 ### Visual VM 
 
