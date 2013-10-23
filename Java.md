@@ -35,3 +35,40 @@ Caused by:
 ### Visual VM 
 
 Worth checking out
+
+### ThreadLocal
+
+- http://javapapers.com/core-java/threadlocal/
+
+```java
+public class ThreadLocalExample {
+    // SimpleDateFormat is not thread-safe, so give one to each thread
+    private static final ThreadLocal<SimpleDateFormat> formatter = new ThreadLocal<SimpleDateFormat>() {
+        @Override
+        protected SimpleDateFormat initialValue()
+        {
+            return new SimpleDateFormat("yyyyMMdd HHmm");
+        }
+    };
+
+    public String formatIt(Date date)
+    {
+        return formatter.get().format(date);
+    }
+}
+
+### ThreadLocalRandom
+
+http://javapapers.com/core-java/threadlocal/
+
+Since Java 7.
+
+```java
+private static final ThreadLocal localRandom =
+    new ThreadLocal() {
+        protected ThreadLocalRandom initialValue() {
+            return new ThreadLocalRandom();
+        }
+};
+
+
