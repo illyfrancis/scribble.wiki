@@ -89,7 +89,6 @@ When to use boxed primitives
 ##### General contract
 - Calling hashCode on same object, same JVM , must return the same integer
 - if two objects are equal must return same integer on each object
-- 
 
 ##### How to implement
 - Want uniform distribution
