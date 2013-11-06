@@ -1,1 +1,1 @@
-[Link](JavaScript-the-Good-Parts)
+[JavaScript the Good Parts](JavaScript-the-Good-Parts)
