@@ -1,5 +1,4 @@
 ## Interesting presentations
-
 - [JAX London Conference](http://www.youtube.com/user/JAXLondonConference?feature=watch)
 - [Graph database](http://www.youtube.com/watch?v=aa2yNCzgmHE)
     - has some good intro to NoSQL categories around (10:00)
@@ -12,6 +11,8 @@
         - Columnar Family, BigTable : Google BigTable, Cassandra
         - Graph : Neo
 
-## My notes
+#### Apache Camel
+- [Deployment Options](http://download.progress.com/5331/open/adobe/prc/psc/091610_apache_camel_deployment/index.htm)
 
+## My notes
 - [JavaScript the Good Parts](JavaScript-the-Good-Parts)
