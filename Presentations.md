@@ -11,6 +11,10 @@
         - Columnar Family, BigTable : Google BigTable, Cassandra
         - Graph : Neo
 
+#### Real-world Akka Recipes (from Scala days)
+Sentinels
+- Supervisors handle failures BELOW them. Sentinels handle failure ABOVE
+
 #### Apache Camel
 - [Deployment Options](http://download.progress.com/5331/open/adobe/prc/psc/091610_apache_camel_deployment/index.htm)
 
