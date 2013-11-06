@@ -1,4 +1,5 @@
 ## Interesting presentations
+#### General
 - [JAX London Conference](http://www.youtube.com/user/JAXLondonConference?feature=watch)
 - [Graph database](http://www.youtube.com/watch?v=aa2yNCzgmHE)
     - has some good intro to NoSQL categories around (10:00)
@@ -10,6 +11,8 @@
             - K -> { k: v, k: v }
         - Columnar Family, BigTable : Google BigTable, Cassandra
         - Graph : Neo
+### Testing
+- [How to write clean, testable code](http://www.youtube.com/watch?v=XcT4yYu_TTs)
 
 #### Real-world Akka Recipes (from Scala days)
 Sentinels
