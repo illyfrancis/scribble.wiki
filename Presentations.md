@@ -14,4 +14,4 @@
 
 ## My notes
 
-[JavaScript the Good Parts](JavaScript-the-Good-Parts)
+- [JavaScript the Good Parts](JavaScript-the-Good-Parts)
