@@ -23,3 +23,4 @@ Sentinels
 
 ## My notes
 - [JavaScript the Good Parts](JavaScript-the-Good-Parts)
+- [Effective Java Reloaded](Effective Java Reloaded)
