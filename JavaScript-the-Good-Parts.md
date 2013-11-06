@@ -1,5 +1,3 @@
-# Javascript The Good Parts
-
 http://code.google.com/edu/languages/index.html#_js_goodparts
 
 Douglas Crockford
