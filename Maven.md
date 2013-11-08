@@ -29,6 +29,7 @@ The most valuable info relating back to WAS is this:
 
 - http://pic.dhe.ibm.com/infocenter/rsahelp/v8r5/index.jsp?topic=%2Fcom.ibm.etools.maven.doc%2Ftopics%2Fmaven_intro.html
 
-Especially the section on how to setup WAS in local repo.
+Especially the section on how to setup WAS in local repo & recommendation on how to set up pom.xml for WAS.
 
 - http://pic.dhe.ibm.com/infocenter/rsahelp/v8r5/index.jsp?topic=%2Fcom.ibm.etools.maven.doc%2Ftopics%2Fadd_libs_to_ear_lib_dir.html
+- http://pic.dhe.ibm.com/infocenter/rsahelp/v8r5/index.jsp?topic=%2Fcom.ibm.etools.maven.doc%2Ftopics%2Fmaven_intro.html
