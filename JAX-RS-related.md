@@ -1,0 +1,1 @@
+- Use Apache Wink with the Jackson JSON processor, http://www.ibm.com/developerworks/library/wa-aj-jackson/
