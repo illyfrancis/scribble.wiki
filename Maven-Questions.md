@@ -25,3 +25,5 @@ And within each lifecylcle, there are multiple phases.
 3. how does maven manage `SNAPSHOT` etc versioning? what's the best practise?
 4. not clear on built-in lifecycle bindings, refer to [this](http://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html#Built-in_Lifecycle_Bindings)
 5. What is WAR overlays?
+6. how to publish source
+7. where to generate javadoc and produce artifacts
