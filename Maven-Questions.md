@@ -35,3 +35,4 @@ And within each lifecylcle, there are multiple phases.
 1. when invoking a *goal*, can it be skipped? E.g. can `test` be called without it invoking `compile`?
 2. for multi module projects, how does it manage dependencies between modules? does it `install` sub modules first?
 3. how does maven manage `SNAPSHOT` etc versioning? what's the best practise?
+4. not clear on built-in lifecycle bindings, refer to [this](http://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html#Built-in_Lifecycle_Bindings)
