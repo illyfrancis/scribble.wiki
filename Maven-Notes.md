@@ -49,10 +49,12 @@ Using `-Dmaven.test.skip=true` instead, you'd also skip the `test` class compila
 
 Unlike `test` it is not bound by default in Maven. But goal `failsafe:integration-test` of can be used to run all tests with name ends with IT. Surefire plugin will automatically skip these tests.
 
-The configuration of the plugin so that:
+To configure the plugin so that:
 
 - `failsafe:integration-test` goal when the `integration-test` phase is invoked and
 - `failsafe:verify` goal (to collect the test's results) when the `verify` phase is invoked
+
+Configuration:
 
     <plugin>
       <groupId>org.apache.maven.plugins</groupId>
