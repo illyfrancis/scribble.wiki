@@ -1,6 +1,6 @@
 ### Given that,
 
-There are three lifecycle phases:
+There are three [lifecycle](http://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html#Lifecycle_Reference) phases:
 
 - clean
 - default
