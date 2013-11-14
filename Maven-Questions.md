@@ -28,3 +28,4 @@ And within each lifecylcle, there are multiple phases.
 6. how to publish source
 7. where to generate javadoc and produce artifacts
 8. Where to define remote repository and best practise?
+9. how to structure jenkins with maven for pipeline views
