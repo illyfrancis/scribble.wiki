@@ -31,3 +31,47 @@ Aparently the default value of `<relativePath>` is `../pom.xml`. The above examp
            |- third-module
                 `- pom.xml
            
+### Surefire:test
+
+The `mvn test` phase is bound to the `sourefire:test` goal.
+
+To run only one specific test `MyUnitTest.java`, 
+
+    mvn test -Dtest=MyUnitTest
+
+To execute a phase that implicitly invokes `surefire:test`, e.g. `install` phase, you can skip tests by
+
+    mvn install -DskipTests=true
+
+Using `-Dmaven.test.skip=true` instead, you'd also skip the `test` class compilation.
+
+### Integration testing
+
+Unlike `test` it is not bound by default in Maven. But goal `failsafe:integration-test` of can be used to run all tests with name ends with IT. Surefire plugin will automatically skip these tests.
+
+The configuration of the plugin so that:
+
+- `failsafe:integration-test` goal when the `integration-test` phase is invoked and
+- `failsafe:verify` goal (to collect the test's results) when the `verify` phase is invoked
+
+    <plugin>
+      <groupId>org.apache.maven.plugins</groupId>
+      <artifactId>maven-failsafe-plugin</artifactId>
+      <version>2.14.1</version>
+      <executions>
+        <execution>
+          <id>integration-test</id>
+          <phase>integration-test</phase>
+          <goals>
+            <goal>integration-test</goal>
+          </goals>
+        </execution>
+        <execution>
+          <id>verify</id>
+          <phase>verify</phase>
+          <goals>
+            <goal>verify</goal>
+          </goals>
+        </execution>
+      <executions>
+    <plugin>
