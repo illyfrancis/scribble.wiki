@@ -30,3 +30,4 @@ And within each lifecylcle, there are multiple phases.
 8. Where to define remote repository and best practise?
 9. how to structure jenkins with maven for pipeline views
 10. usage of mvn release plugin, haven't had much use before
+11. can `classifier` in coordinates be used to produce two builds of the same? refer to book 'definitive guide to maven' chapter 9.5.1
