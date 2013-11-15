@@ -100,5 +100,5 @@ Example: exactly 3.8.2
 
     <version>[3.8.2]</version>
 
-Note, when defined like this `<version>3.8.2</version>` it is allow anything but prefer 3.8.2.
+**Note, when defined like this `<version>3.8.2</version>` it is allow anything but prefer 3.8.2.**
     
