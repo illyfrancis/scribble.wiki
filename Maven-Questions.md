@@ -58,6 +58,9 @@ Given the lifecycle phases,
 - http://stackoverflow.com/questions/14605779/maven-best-way-to-change-snapshot-to-release-version-for-parent-child-modules-w?lq=1
 - [versioning and release in multi projects](http://stackoverflow.com/questions/12038984/best-practice-versioning-and-releases-in-multiprojects?rq=1)
 
+### jenkins release plugin
+
+- http://stackoverflow.com/questions/11250474/what-are-the-options-for-release-management-using-jenkins?rq=1
 ### version plugin (useful?)
 
 - http://mojo.codehaus.org/versions-maven-plugin/usage.html
