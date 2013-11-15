@@ -55,7 +55,6 @@ Given the lifecycle phases,
 ### maven release plugin
 - http://stackoverflow.com/questions/9554688/maven-versioning-best-practices
 - http://stackoverflow.com/questions/14605779/maven-best-way-to-change-snapshot-to-release-version-for-parent-child-modules-w?lq=1
-- 
 
 ### version plugin (useful?)
 
