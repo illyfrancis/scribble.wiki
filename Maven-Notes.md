@@ -77,3 +77,28 @@ Configuration:
         </execution>
       <executions>
     <plugin>
+
+### Dependency version ranges
+
+- exclusive : `(, )`
+- inclusive : `[, ]`
+
+Example: greater than equal to 3.8 but less than 4.0
+
+    <dependency>
+      <groupId>junit</groupId>
+      <artifactId>junit</artifactId>
+      <version>[3.8,4.0)</version>
+      <scope>test</scope>
+    </dependency>
+
+Example: less than equal to 3.8
+
+    <version>[,3.8]</version>
+
+Example: exactly 3.8.2
+
+    <version>[3.8.2]</version>
+
+Note, when defined like this `<version>3.8.2</version>` it is allow anything but prefer 3.8.2.
+    
