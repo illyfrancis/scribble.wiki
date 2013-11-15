@@ -53,8 +53,10 @@ Given the lifecycle phases,
 - how does the user's name map to actual email address? via ldap? (active dir?)
 
 ### maven release plugin
+
 - http://stackoverflow.com/questions/9554688/maven-versioning-best-practices
 - http://stackoverflow.com/questions/14605779/maven-best-way-to-change-snapshot-to-release-version-for-parent-child-modules-w?lq=1
+- [versioning and release in multi projects](http://stackoverflow.com/questions/12038984/best-practice-versioning-and-releases-in-multiprojects?rq=1)
 
 ### version plugin (useful?)
 
