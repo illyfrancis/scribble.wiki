@@ -30,6 +30,7 @@ And within each lifecylcle, there are multiple phases.
 8. Where to define remote repository and best practise?
 9. how to structure jenkins with maven for pipeline views
 10. usage of mvn release plugin, haven't had much use before
+  - see below
 11. can `classifier` in coordinates be used to produce two builds of the same? refer to book 'definitive guide to maven' chapter 9.5.1
 
 ### Questions for multi module projects
@@ -50,3 +51,12 @@ Given the lifecycle phases,
 - How should we define the jobs in jenkins? `compile ... test`?
 - Where should the static analysis jobs go? in between or a parallel jobs after compile?
 - how does the user's name map to actual email address? via ldap? (active dir?)
+
+### maven release plugin
+- http://stackoverflow.com/questions/9554688/maven-versioning-best-practices
+- http://stackoverflow.com/questions/14605779/maven-best-way-to-change-snapshot-to-release-version-for-parent-child-modules-w?lq=1
+- 
+
+### version plugin (useful?)
+
+- http://mojo.codehaus.org/versions-maven-plugin/usage.html
