@@ -31,3 +31,22 @@ And within each lifecylcle, there are multiple phases.
 9. how to structure jenkins with maven for pipeline views
 10. usage of mvn release plugin, haven't had much use before
 11. can `classifier` in coordinates be used to produce two builds of the same? refer to book 'definitive guide to maven' chapter 9.5.1
+
+### Questions for multi module projects
+
+1. Should build happen on the root project only?
+2. what about install and deploy?
+  - doesn't make sense to install EAR and also its JAR and WAR project?
+3. What about release process?
+4. how to manage application version number? is it different from `<version>`?
+5. how to keep the version number in sync when working in multi module projects?
+
+### Q's relating to CI
+
+Given the lifecycle phases,
+
+    ... -> compile -> test compile -> test -> package -> it -> verify -> install -> deploy
+
+- How should we define the jobs in jenkins? `compile ... test`?
+- Where should the static analysis jobs go? in between or a parallel jobs after compile?
+- how does the user's name map to actual email address? via ldap? (active dir?)
