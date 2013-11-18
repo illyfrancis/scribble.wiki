@@ -23,12 +23,12 @@ Aparently the default value of `<relativePath>` is `../pom.xml`. The above examp
 
     some-multi-modules-project
       |- pom.xml (POM aggregator)
-      |- some-modules
+      `- some-modules
            |- first-module
-           |    |- pom.xml
+           |    `- pom.xml
            |- second-module
-           |    |- pom.xml
-           |- third-module
+           |    `- pom.xml
+           `- third-module
                 `- pom.xml
            
 ### Surefire:test
