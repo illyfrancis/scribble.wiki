@@ -2,6 +2,8 @@ Not in particular order:
 
 1. create multi module project
   - ear, war, ejb, jar
+  - ear to have common `lib`
+  - produce skinny war?
 2. drive it from maven
   - may need nexus setup for deploy
 3. unit tests
