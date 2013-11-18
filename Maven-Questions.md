@@ -61,6 +61,7 @@ Given the lifecycle phases,
 ### jenkins release plugin
 
 - http://stackoverflow.com/questions/11250474/what-are-the-options-for-release-management-using-jenkins?rq=1
+
 ### version plugin (useful?)
 
 - http://mojo.codehaus.org/versions-maven-plugin/usage.html
