@@ -51,6 +51,8 @@ Given the lifecycle phases,
 - How should we define the jobs in jenkins? `compile ... test`?
 - Where should the static analysis jobs go? in between or a parallel jobs after compile?
 - how does the user's name map to actual email address? via ldap? (active dir?)
+- assuming a multi module projects, it would only make sense to build the top level project. But how to drive/trigger the top level build based on sub-module changes. Also does it make sense to have a separate job just for the sub modules?
+  - for example, if there's TOP, EAR, JAR and WAR and something in JAR changes. Should it trigger the build on TOP, EAR and WAR as well as it's own JAR project?
 
 ### maven release plugin
 
