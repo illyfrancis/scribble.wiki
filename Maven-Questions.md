@@ -41,6 +41,8 @@ And within each lifecylcle, there are multiple phases.
 3. What about release process?
 4. how to manage application version number? is it different from `<version>`?
 5. how to keep the version number in sync when working in multi module projects?
+6. how about structure of the projects in VCS?
+  - aggeregate project belongin to trunk/branch/tags? or trunk/branch/tags then each projects underneath?
 
 ### Q's relating to CI
 
