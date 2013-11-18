@@ -4,6 +4,7 @@ Not in particular order:
   - ear, war, ejb, jar
   - ear to have common `lib`
   - produce skinny war?
+  - that can be used with WAS
 2. drive it from maven
   - may need nexus setup for deploy
 3. unit tests
