@@ -59,6 +59,7 @@ Given the lifecycle phases,
 - http://stackoverflow.com/questions/9554688/maven-versioning-best-practices
 - http://stackoverflow.com/questions/14605779/maven-best-way-to-change-snapshot-to-release-version-for-parent-child-modules-w?lq=1
 - [versioning and release in multi projects](http://stackoverflow.com/questions/12038984/best-practice-versioning-and-releases-in-multiprojects?rq=1)
+  - the accepted answer doesn't look quite right to me though. what's the real purpose of using `<dependencyManagement>`?
 
 ### jenkins release plugin
 
