@@ -2,11 +2,15 @@
 
 ### Directories
 
+Traditionally, LDAP directory entries are arranged in a hierarchical structure that reflects organizatinoal boundaries.
+
+Each directory entry has a special attribute called `objectClass`. This attribute controls which attributes are required and allowed in an entry. i.e. the values of the `objectClass` attribute determine the schema rules the entry must obey.
+
 LDAP refers to entries with Distinguished Names (DNs). DNs consist of the name of the entry itself as well as the names, in order from bottom to top, of the objects above it in the directory. E.g. the complete DN for the entry in the bottom left corner is `cn=Tim Jones, o=IBM, c=US`.
 
 Each entry has at least one attribute that is used to name the entry. This naming attribute is called the Relative Distinguished Name (RDN) of the entry. (*<- is this Tivoli specific term?*)
 
-#### LDAP directory structure
+##### Example LDAP directory structure
 
                     ("root")
          o=ibm, c=us /    \
