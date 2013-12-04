@@ -80,3 +80,14 @@ http://www.c2.com/cgi/wiki?DoubleBraceInitialization
 ### Java idioms
 
 http://www.c2.com/cgi/wiki?JavaIdioms
+
+### Classpath wild cards since Java 6
+
+Use `java -classpath ./lib/* app.Main` instead of
+`java -classpath ./lib/log4j.jar:./lib/another.jar... app.Main`
+
+http://docs.oracle.com/javase/6/docs/technotes/tools/windows/classpath.html
+
+### hidden features listed in so
+
+http://stackoverflow.com/questions/15496/hidden-features-of-java?rq=1
