@@ -71,4 +71,10 @@ private static final ThreadLocal localRandom =
         }
 };
 
+### Double brace initialization
 
+http://www.c2.com/cgi/wiki?DoubleBraceInitialization
+
+### Java idioms
+
+http://www.c2.com/cgi/wiki?JavaIdioms
