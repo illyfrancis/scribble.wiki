@@ -37,6 +37,10 @@ You are not limited to the traditional hierarchy when structuring your directory
 
 #### Domain component structure example
 
+> Some notes: in this context the `dc` refers to "domain component"
+> `cn` refers to "common name", `sn` for surname, `mail` for email address etc
+> apparently the attribute names are typically mnemonic strings.
+
 Say that you want to create a directory using the domain component structure that will contain employee data such as names, telephone numbers, and email addresses. You use the suffix or naming context based on the TCP/IP domain. This directory might be visualized as something similar to the following:
 
     /
