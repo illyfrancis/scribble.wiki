@@ -38,8 +38,8 @@ You are not limited to the traditional hierarchy when structuring your directory
 #### Domain component structure example
 
 > Some notes: in this context the `dc` refers to "domain component"
-> `cn` refers to "common name", `sn` for surname, `mail` for email address etc
-> apparently the attribute names are typically mnemonic strings.
+> `cn` refers to "common name", `sn` for surname, `mail` for email address etc.
+> Apparently the attribute names are typically mnemonic strings.
 
 Say that you want to create a directory using the domain component structure that will contain employee data such as names, telephone numbers, and email addresses. You use the suffix or naming context based on the TCP/IP domain. This directory might be visualized as something similar to the following:
 
@@ -101,4 +101,8 @@ When entered in the Directory Server this data might actually look similar to th
     telephonenumber: 555-555-1235
     mail: jsmith@ibm.com
 
-You will notice that the each entry contains attribute values called objectclass. The objectclass values define what attributes are allowed in the entry, such as telephonenumber or givenname. The allowed object classes are defined in the schema. The schema is a set of rules that defines the type of entries allowed in the database.
+You will notice that the each entry contains attribute values called `objectclass`. The `objectclass` values define what attributes are allowed in the entry, such as `telephonenumber` or `givenname`. The allowed object classes are defined in the `schema`. 
+
+#### Schema
+
+The schema is a set of rules that defines the type of entries allowed in the database.
