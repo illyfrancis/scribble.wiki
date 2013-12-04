@@ -35,3 +35,66 @@ To give an LDAP server the capability to manage part of an LDAP directory, you s
 
 You are not limited to the traditional hierarchy when structuring your directory. The domain component structure, for example, is gaining popularity. With this structure, entries are composed of the parts of `TCP/IP` domain. E.g. `dc=ibm,dc=com` may be preferable to `o=ibm,c=us`
 
+#### Domain component structure example
+
+Say that you want to create a directory using the domain component structure that will contain employee data such as names, telephone numbers, and email addresses. You use the suffix or naming context based on the TCP/IP domain. This directory might be visualized as something similar to the following:
+
+    /
+    |
+    +- ibm.com
+       |
+       +- employees
+          |
+          +- Tim Jones
+          |  555-555-1234
+          |  tjones@ibm.com
+          |
+          +- John Smith
+             555-555-1235
+             jsmith@ibm.com
+
+When entered in the Directory Server this data might actually look similar to the following:
+
+    # suffix ibm.com
+    dn: dc=ibm,dc=com
+    objectclass: top
+    objectclass: domain
+    dc: ibm
+
+    # employees directory
+    dn: cn=employees,dc=ibm,dc=com
+    objectclass: top
+    objectclass: container
+    cn: employees
+
+    # employee Tim Jones
+    dn: cn=Tim Jones,cn=employees,dc=ibm,dc=com
+    objectclass: top
+    objectclass: person
+    objectclass: organizationalPerson
+    objectclass: inetOrgPerson
+    objectclass: publisher
+    objectclass: ePerson
+    cn: Tim Jones
+    cn: "Jones, Tim"
+    sn: Jones
+    givenname: Tim
+    telephonenumber: 555-555-1234
+    mail: tjones@ibm.com
+
+    # employee John Smith
+    dn: cn=John Smith,cn=employees,dc=ibm,dc=com
+    objectclass: top
+    objectclass: person
+    objectclass: organizationalPerson
+    objectclass: inetOrgPerson
+    objectclass: publisher
+    objectclass: ePerson
+    cn: John Smith
+    cn: "Smith, John"
+    sn: Smith
+    givenname: John
+    telephonenumber: 555-555-1235
+    mail: jsmith@ibm.com
+
+You will notice that the each entry contains attribute values called objectclass. The objectclass values define what attributes are allowed in the entry, such as telephonenumber or givenname. The allowed object classes are defined in the schema. The schema is a set of rules that defines the type of entries allowed in the database.
