@@ -56,6 +56,7 @@ public class ThreadLocalExample {
         return formatter.get().format(date);
     }
 }
+```
 
 ### ThreadLocalRandom
 
@@ -70,6 +71,7 @@ private static final ThreadLocal localRandom =
             return new ThreadLocalRandom();
         }
 };
+```
 
 ### Double brace initialization
 
