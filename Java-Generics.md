@@ -16,9 +16,9 @@ In the context of covariant and contravariant in generics, there a Get and Put p
 ##### Example
 
 This principle at work in the signature of the copy method
-
-    public static <T> void copy(List<? super T> dest, List<? extends T> src)
-
+```java
+public static <T> void copy(List<? super T> dest, List<? extends T> src)
+```
 #### Covariant return types
 
 Since Java 5.
