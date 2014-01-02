@@ -36,6 +36,7 @@ Caused by:
     - `-Xloggc:<pathtofile>` path to the log output, make sure you've got disk space
     - `-XX:+PrintGCDetails` minimum information for tools to help, place `-verbose:gc` with this
     - `-XX:+PrintTenuringDistribution` premature promotion information
+  - it's no longer need to set `-Xms` and `-Xmx` to the same value, it was a workaround 3 - 4 years ago but no longer need to. (around 0:42)
 
 ### Visual VM 
 
