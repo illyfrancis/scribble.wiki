@@ -35,7 +35,7 @@ Caused by:
     - `-verbose:gc`
     - `-Xloggc:<pathtofile>` path to the log output, make sure you've got disk space
     - `-XX:+PrintGCDetails` minimum information for tools to help, place `-verbose:gc` with this
-    - `XX:+PrintTenuringDistribution` premature promotion information
+    - `-XX:+PrintTenuringDistribution` premature promotion information
 
 ### Visual VM 
 
