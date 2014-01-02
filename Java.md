@@ -31,6 +31,11 @@ Caused by:
 - Visual Tutorial from Oracle
 - http://www.oracle.com/webfolder/technetwork/tutorials/obe/java/gc01/index.html#RequiredSoftware
 - Presentation: [Visualizing Java Garbage Collection](http://www.infoq.com/presentations/Visualizing-Java-GC)
+  - according to presentation the 'mandatory' flags are:
+    - `-verbose:gc`
+    - `-Xloggc:<pathtofile>` path to the log output, make sure you've got disk space
+    - `-XX:+PrintGCDetails` minimum information for tools to help, place `-verbose:gc` with this
+    - `XX:+PrintTenuringDistribution` premature promotion information
 
 ### Visual VM 
 
