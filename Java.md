@@ -30,7 +30,7 @@ Caused by:
 
 - Visual Tutorial from Oracle
 - http://www.oracle.com/webfolder/technetwork/tutorials/obe/java/gc01/index.html#RequiredSoftware
-
+- Presentation: [Visualizing Java Garbage Collection](http://www.infoq.com/presentations/Visualizing-Java-GC)
 
 ### Visual VM 
 
