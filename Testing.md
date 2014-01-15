@@ -11,6 +11,7 @@
 
 > some [notes](http://stackoverflow.com/questions/15518148/maven-javaee-api-vs-jboss-javaee-6-0) about JEE6 api dependencies
 > and also in getting started [guide](http://arquillian.org/guides/getting_started/)
+> and some [other](http://stackoverflow.com/questions/3424207/testing-against-java-ee-6-api) blog
 
 #### Rest testing
 
