@@ -6,3 +6,8 @@
 
 - http://spring.io/guides/tutorials/rest/4/
 - look at the next part for security testing also
+
+#### Rest testing with code coverage
+
+- http://sonarqube.15.x6.nabble.com/IT-Testing-code-coverage-with-Jacoco-td5006840.html
+- http://stackoverflow.com/questions/17433046/integration-test-of-rest-apis-with-code-coverage
