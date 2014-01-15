@@ -9,6 +9,10 @@
 - https://github.com/arquillian/arquillian-container-was
 - more recent blog about WAS container with Arquillian [here](http://arquillian.org/blog/2013/07/22/arquillian-container-was-1-0-0-Alpha1/)
 
+> some notes about JEE6 api dependencies
+> http://stackoverflow.com/questions/15518148/maven-javaee-api-vs-jboss-javaee-6-0
+> and also in getting started guide http://arquillian.org/guides/getting_started/
+
 #### Rest testing
 
 - with [rest-assured](http://code.google.com/p/rest-assured/)
