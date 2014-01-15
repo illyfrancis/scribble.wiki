@@ -7,6 +7,7 @@
 - [link](https://community.jboss.org/thread/155524?start=15&tstart=0) but not sure if there's a solution...
 - [this](https://docs.jboss.org/author/display/ARQ/WAS+V8.0+-+Remote) is the documentation linked off from the blog above. it sounds like should work...
 - https://github.com/arquillian/arquillian-container-was
+- more recent blog about WAS container with Arquillian [here](http://arquillian.org/blog/2013/07/22/arquillian-container-was-1-0-0-Alpha1/)
 
 #### Rest testing
 
