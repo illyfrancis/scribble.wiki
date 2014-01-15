@@ -2,9 +2,10 @@
 
 - http://zeroturnaround.com/rebellabs/the-correct-way-to-use-integration-tests-in-your-build-process/
 
-#### Integration test with Aquillian and WAS
+#### Integration test with Arquillian and WAS
 
 - [link](https://community.jboss.org/thread/155524?start=15&tstart=0) but not sure if there's a solution...
+- [this](https://docs.jboss.org/author/display/ARQ/WAS+V8.0+-+Remote) is the documentation linked off from the blog above. it sounds like should work...
 
 #### Rest testing
 
