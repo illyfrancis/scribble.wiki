@@ -8,3 +8,7 @@
 #### WebSphere Application Server & Java SDK versions
 
 * http://www-01.ibm.com/support/docview.wss?uid=swg27005002
+
+#### Maven & Liberty profile
+
+* http://pic.dhe.ibm.com/infocenter/wasinfo/v8r5/index.jsp?topic=%2Fcom.ibm.websphere.wlp.express.doc%2Fae%2Frwlp_maven_stopserver.html
