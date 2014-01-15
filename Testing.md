@@ -2,6 +2,10 @@
 
 - http://zeroturnaround.com/rebellabs/the-correct-way-to-use-integration-tests-in-your-build-process/
 
+#### Integration test with Aquillian and WAS
+
+- [link](https://community.jboss.org/thread/155524?start=15&tstart=0) but not sure if there's a solution...
+
 #### Rest testing
 
 - with [rest-assured](http://code.google.com/p/rest-assured/)
