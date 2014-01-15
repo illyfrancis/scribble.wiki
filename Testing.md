@@ -2,6 +2,10 @@
 
 - http://zeroturnaround.com/rebellabs/the-correct-way-to-use-integration-tests-in-your-build-process/
 
+#### Rest testing
+
+- with [rest-assured](http://code.google.com/p/rest-assured/)
+
 #### Rest testing with spring RestTemplate
 
 - http://spring.io/guides/tutorials/rest/4/
