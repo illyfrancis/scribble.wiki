@@ -35,6 +35,10 @@ Especially the section on how to setup WAS in local repo & recommendation on how
 - http://pic.dhe.ibm.com/infocenter/rsahelp/v8r5/index.jsp?topic=%2Fcom.ibm.etools.maven.doc%2Ftopics%2Fmaven_intro.html
 - simpler example dealing with war only but good explanation [here](http://stackoverflow.com/questions/4176120/maven-java-ee-and-module-project-pom)
 
+#### Need to look at this
+
+- http://stackoverflow.com/a/15230037
+
 ## Check out Cargo
 
 http://cargo.codehaus.org/
