@@ -7,6 +7,7 @@
 ### Other products?
 
 - [blog](http://java.dzone.com/articles/why-you-shouldnt-use-quartz), bashing quartz and mentions [Obsidian scheduler](http://obsidianscheduler.com/)
+  - tried the online demo, very clunky and not nice
 - JobServer (http://www.grandlogic.com/content/html_docs/main.shtml)
   - convoluted docs, not easy to follow what's what
   - appears to be using GWT for UI, not interested
