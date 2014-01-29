@@ -8,6 +8,8 @@
 
 - [blog](http://java.dzone.com/articles/why-you-shouldnt-use-quartz), bashing quartz and mentions [Obsidian scheduler](http://obsidianscheduler.com/)
 - JobServer (http://www.grandlogic.com/content/html_docs/main.shtml)
+  - convoluted docs, not easy to follow what's what
+  - appears to be using GWT for UI, not interested
 - QuartzDesk (http://www.quartzdesk.com/)
   - $990
 - Quartz Scheduler GUI (http://quartz-scheduler-gui.com/)
