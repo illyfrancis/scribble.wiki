@@ -1,0 +1,12 @@
+### Quartz
+
+- http://quartz-scheduler.org/
+- Tutorials
+  - http://quartz-scheduler.org/documentation/quartz-2.2.x/tutorials/
+
+### Other products?
+
+- [blog](http://java.dzone.com/articles/why-you-shouldnt-use-quartz), bashing quartz and mentions [Obsidian scheduler](http://obsidianscheduler.com/)
+- JobServer (http://www.grandlogic.com/content/html_docs/main.shtml)
+- QuartzDesk (http://www.quartzdesk.com/)
+- Quartz Scheduler GUI (http://quartz-scheduler-gui.com/)
