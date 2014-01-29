@@ -13,6 +13,7 @@
   - appears to be using GWT for UI, not interested
 - QuartzDesk (http://www.quartzdesk.com/)
   - $990
+  - works as a javaagent, meaning change to vm argument setting in WebSphere, not good..
 - Quartz Scheduler GUI (http://quartz-scheduler-gui.com/)
   - $49
   - looks horrible
