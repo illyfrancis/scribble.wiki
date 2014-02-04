@@ -4,8 +4,8 @@
 - Locust.io
 
 ### JVM Monitoring
-- JMX trans
-- Yammer Metrics
+- [JMX trans](https://github.com/jmxtrans/jmxtrans)
+- [Yammer Metrics](http://metrics.codahale.com/)
 
 ### System monitoring
 - Nagios
