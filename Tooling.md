@@ -6,6 +6,7 @@
 ### JVM Monitoring
 - [JMX trans](https://github.com/jmxtrans/jmxtrans)
 - [Yammer Metrics](http://metrics.codahale.com/)
+  - presentation http://pivotallabs.com/139-metrics-metrics-everywhere/
 
 ### System monitoring
 - Nagios
