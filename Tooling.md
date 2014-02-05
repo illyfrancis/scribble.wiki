@@ -5,6 +5,8 @@
 
 ### JVM Monitoring
 - [JMX trans](https://github.com/jmxtrans/jmxtrans)
+  - runs on Linux (Debian or RPM) (unable to run in Windows? or OSX)
+  - this might be a show stopper
 - [Yammer Metrics](http://metrics.codahale.com/)
   - presentation http://pivotallabs.com/139-metrics-metrics-everywhere/
 
