@@ -13,3 +13,9 @@
 
 * http://pic.dhe.ibm.com/infocenter/wasinfo/v8r5/index.jsp?topic=%2Fcom.ibm.websphere.wlp.express.doc%2Fae%2Frwlp_maven_stopserver.html
 * [blog](http://sonarqube.15.x6.nabble.com/IT-Testing-code-coverage-with-Jacoco-td5006840.html)
+
+#### WASDev
+
+Download links to RAD, Eclipse plugins, Liberty profiles, WebSphere server etc
+
+* https://www.ibmdw.net/wasdev/downloads/
