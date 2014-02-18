@@ -18,4 +18,5 @@ http://www.redbooks.ibm.com/redpieces/abstracts/sg248076.html?Open
 
 ### Online doco for RAD 9
 
-http://pic.dhe.ibm.com/infocenter/radhelp/v9/index.jsp?topic=%2Fcom.ibm.websphere.wlp.nd.multiplatform.doc%2Fae%2Ftwlp_msg_single.html
+- http://pic.dhe.ibm.com/infocenter/radhelp/v9/index.jsp?topic=%2Fcom.ibm.websphere.wlp.nd.multiplatform.doc%2Fae%2Ftwlp_msg_single.html
+- http://pic.dhe.ibm.com/infocenter/wasinfo/v8r5/index.jsp?topic=%2Fcom.ibm.websphere.wlp.express.doc%2Fae%2Ftwlp_dep_msg_mdbsib.html
