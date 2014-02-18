@@ -9,3 +9,7 @@ http://stackoverflow.com/questions/19926166/concurrent-freehand-drawing-in-fabri
 ### whiteboard app
 
 - https://github.com/opinsys/walma
+
+### SVG library
+
+- http://snapsvg.io/
