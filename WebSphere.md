@@ -15,3 +15,7 @@ https://www.ibmdw.net/wasdev/downloads/websphere-application-server-liberty-prof
 ### Redbook (Liberty Profile Guide for developers)
 
 http://www.redbooks.ibm.com/redpieces/abstracts/sg248076.html?Open
+
+### Online doco for RAD 9
+
+http://pic.dhe.ibm.com/infocenter/radhelp/v9/index.jsp?topic=%2Fcom.ibm.websphere.wlp.nd.multiplatform.doc%2Fae%2Ftwlp_msg_single.html
