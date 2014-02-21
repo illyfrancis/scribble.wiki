@@ -10,4 +10,4 @@
 - bower
 
 ### Browserify stuff
-- http://coenraets.org/blog/2014/01/browserify-sample-application-with-backbone-jquery-handlebars-and-cordova/
+- [sample app](http://coenraets.org/blog/2014/01/browserify-sample-application-with-backbone-jquery-handlebars-and-cordova/)
