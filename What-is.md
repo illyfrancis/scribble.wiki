@@ -1,6 +1,9 @@
 ##### Infinispan
 * http://refcardz.dzone.com/refcardz/getting-started-infinispan
 
+#### Vagrant
+
+- http://www.vagrantup.com/
 
 #### DCEVM
 - Alternative to JRebel
