@@ -8,3 +8,6 @@
 ### Dependency Management
 - [browserify](http://browserify.org/)
 - bower
+
+### Browserify stuff
+- http://coenraets.org/blog/2014/01/browserify-sample-application-with-backbone-jquery-handlebars-and-cordova/
