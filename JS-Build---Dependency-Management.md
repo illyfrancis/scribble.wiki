@@ -11,3 +11,6 @@
 
 ### Browserify stuff
 - [sample app](http://coenraets.org/blog/2014/01/browserify-sample-application-with-backbone-jquery-handlebars-and-cordova/)
+- related projects
+  - [watchfy](https://github.com/substack/watchify)
+  - [beefy](https://github.com/chrisdickinson/beefy)
