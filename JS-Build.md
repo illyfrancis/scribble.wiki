@@ -1,6 +1,0 @@
-### Maven + grunt + bower
-- http://addyosmani.com/blog/making-maven-grunt/
-
-### Frontend maven plugin
-- https://github.com/eirslett/frontend-maven-plugin
-- from [this](http://stackoverflow.com/questions/14942733/is-it-possible-to-compile-grunt-project-from-maven) stackoverflow
