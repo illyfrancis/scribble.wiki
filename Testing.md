@@ -7,6 +7,8 @@ This provides a *systematic* way to check that *your code* remains in sync with 
 
 > via JB Rainsberger, GOOS mailing list, "Unit-test mock/stub assumptions rots", 15 March 2012
 
+Also related fro Martin Flowlers [bliki](http://martinfowler.com/bliki/IntegrationContractTest.html)
+
 ### Other topics
 
 #### Integration test
