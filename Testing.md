@@ -1,3 +1,14 @@
+### Contract and Collaboration tests
+
+- A *stub* in a collaboration test must correspond to an expected result in a contract test
+- An expectation in a collaboration test must correspond to an action in a contract test
+
+This provides a *systematic* way to check that *your code* remains in sync with the implementations of *the component you are mocking*
+
+> via JB Rainsberger, GOOS mailing list, "Unit-test mock/stub assumptions rots", 15 March 2012
+
+### Other topics
+
 #### Integration test
 
 - http://zeroturnaround.com/rebellabs/the-correct-way-to-use-integration-tests-in-your-build-process/
