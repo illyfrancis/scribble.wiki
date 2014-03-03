@@ -23,6 +23,7 @@ http://www.ibm.com/developerworks/training/kp/j-kp-concurrency/
   - `ScheduledExecutorService`
   - Timeout methods
   - also look at `.locks` and `.atomic` package, `CyclicBarrier`
+- [Java concurrency bug patterns for multicore systems](http://www.ibm.com/developerworks/library/j-concurrencybugpatterns/)
 
 ### Actor concurrency
 http://www.ibm.com/developerworks/training/kp/j-kp-actorconcurrency/
