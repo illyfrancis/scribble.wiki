@@ -15,6 +15,8 @@
     * ring list example around 0:24:00 
     * use if as object-capability security (27:00)
     * *** NEED TO WATCH AGAIN - was falling asleep !!! ***
+- [Everything you wanted to know about actors but were afraid to ask](http://letitcrash.com/post/20964174345/carl-hewitt-explains-the-essence-of-the-actor)
+  - [my notes]()
 
 #### Akka/Scala Actor
 
