@@ -33,9 +33,7 @@ http://www.ibm.com/developerworks/training/kp/j-kp-concurrency/
   5. multi-stage access (where it needs access to multiple resources of which are individually thread safe but in combination or when you use them together they are not. hence need synchronized them)
   6. symmetric lock deadlock (read it again and look for Concurrency in Practice for workaround)
 
-#### Examples
-
-1. Lock leak
+##### Example - lock leak
 ```
 private final Lock lock = new ReentrantLock();
 
@@ -62,8 +60,6 @@ public void lockLeak() {
   }
 }
 ```
-
-2. another
 
 ### Actor concurrency
 http://www.ibm.com/developerworks/training/kp/j-kp-actorconcurrency/
