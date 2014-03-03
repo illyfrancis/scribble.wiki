@@ -29,6 +29,9 @@ http://www.ibm.com/developerworks/training/kp/j-kp-concurrency/
     - read through the example but the gist is the synchronized field is updated with a 'different' instance
   3. `java.util.concurrent` lock leak
     - i.e. Lock.lock() invocation without unlock() on the same instance causes a lock leak (see below).
+  4. performance tuning synchronized blocks (instead, reduce the scope of synch block to be more effective
+  5. multi-stage access (where it needs access to multiple resources of which are individually thread safe but in combination or when you use them together they are not. hence need synchronized them)
+  6. symmetric lock deadlock (read it again and look for Concurrency in Practice for workaround)
 
 #### Examples
 
