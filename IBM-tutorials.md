@@ -57,7 +57,8 @@ public void lockLeak() {
   finally {
     lock.unlock();
   }
-}```
+}
+```
 
 2. another
 
