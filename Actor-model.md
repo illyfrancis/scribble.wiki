@@ -1,11 +1,12 @@
 > From http://letitcrash.com/post/20964174345/carl-hewitt-explains-the-essence-of-the-actor
+>> someone's [takeaway](http://theburningmonk.com/2012/09/takeaways-from-hewitt-meijer-and-szyperskis-talk-on-the-actor-model/)
 
 ## Actor basis
 > By Carl Hewitt
 
 ### What is an actor? 
 
-Fundamantal Unit of computations which embodies:
+Fundamental unit of computations which embodies:
 
 1. processing
 2. storage
