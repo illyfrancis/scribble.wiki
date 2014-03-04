@@ -1,3 +1,7 @@
 http://stackoverflow.com/questions/16329055/javascript-rest-client-and-session-management
 
 http://stackoverflow.com/questions/6068113/do-sessions-really-violate-restfulness
+
+### Some opinion on rest and filter
+
+http://stackoverflow.com/questions/1296421/rest-complex-applications/1297275#1297275
