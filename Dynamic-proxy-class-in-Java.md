@@ -1,0 +1,3 @@
+- From [oracle](http://docs.oracle.com/javase/6/docs/technotes/guides/reflection/proxy.html)
+- Lecture [slides](http://userpages.umbc.edu/~tarr/dp/lectures/DynProxies-2pp.pdf)
+  - towards the end it provides one example of using dynamic proxy as a decorator to add logging capability
