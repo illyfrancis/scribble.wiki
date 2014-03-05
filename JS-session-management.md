@@ -8,9 +8,11 @@ Some debates over use of cookie to maintain "auth token". Some argue it isn't tr
 
 My opinion is that with cookie it would be more difficult for non-browser REST client to implement as the cookie stuff has to be incorporated. E.g. use httpclient via code... 
 
-### Sequence?
+### Scenarios
 
 ![not authenticated](https://raw.github.com/illyfrancis/scribble/master/sessions/docs/not-authenticated.png)
+
+In the following decision should be made about http return code. 302 vs 401. What is more correct semantically?
 ![pre-authenticated](https://raw.github.com/illyfrancis/scribble/master/sessions/docs/pre-authenticated.png)
 
 ### Still remaining question
