@@ -15,7 +15,11 @@ My opinion is that with cookie it would be more difficult for non-browser REST c
 
 ### Still remaining question
 
-> How to detect session timeout while working in client?
+> Q1: Should the auth service provide an API to authenticate the user with username/password pair and reply with authentication token? (not in a cookie)
+
+What's the implication with this?
+
+> Q2: How to detect session timeout while working in client?
 
 One approach might be to periodically 'ping' the server in the background where the 'period' is less than the session timeout period set on server. [from SO](http://stackoverflow.com/questions/3877821/how-to-keep-alive-a-users-session-while-they-are-posting-on-a-forum)
 
