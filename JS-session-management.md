@@ -10,6 +10,7 @@ My opinion is that with cookie it would be more difficult for non-browser REST c
 
 ### Sequence?
 
+![not authenticated](https://www.websequencediagrams.com/index.php?png=mscPV8DWr)
 ![pre-authenticated](https://www.websequencediagrams.com/index.php?png=mscYDAgpt)
 
 ### Still remaining question
