@@ -1,12 +1,16 @@
 ### Authentication with cookie?
 
-Some debates over use of cookie to maintain "auth token". Some argue it isn't truely RESTful and the auth token should be passed in along with the request. (header or url)
+Some debates over use of cookie to maintain "auth token". Some argue it isn't truely RESTful and the auth token should be passed in along with the request in header or as part of url.
 
 - http://stackoverflow.com/questions/16329055/javascript-rest-client-and-session-management
 - http://stackoverflow.com/questions/6068113/do-sessions-really-violate-restfulness
 - http://stackoverflow.com/questions/319530/restful-authentication?lq=1
 
 My opinion is that with cookie it would be more difficult for non-browser REST client to implement as the cookie stuff has to be incorporated. E.g. use httpclient via code... 
+
+### Sequence?
+
+
 
 ### Still remaining question
 
