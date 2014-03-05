@@ -10,8 +10,8 @@ My opinion is that with cookie it would be more difficult for non-browser REST c
 
 ### Sequence?
 
-![not authenticated](https://github.com/illyfrancis/scribble/blob/master/sessions/docs/not-authenticated.png)
-![pre-authenticated](https://www.websequencediagrams.com/index.php?png=mscYDAgpt)
+![not authenticated](https://github.com/illyfrancis/scribble/sessions/docs/not-authenticated.png)
+![pre-authenticated](https://raw.github.com/illyfrancis/scribble/master/sessions/docs/pre-authenticated.png)
 
 ### Still remaining question
 
