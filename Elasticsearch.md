@@ -43,3 +43,57 @@ curl -XPUT http://localhost:9200/literature/quote/one -d'
 
 indexes live in the cluster,
 documents live in indexes
+
+## Key points
+
+### Documents
+
+* a single arbitrary JSON object
+* stored as a text blob + indexes on fields
+* all fields get an inverted index(es)
+
+### Types
+
+* defines the schema for documents
+* defines indexing rules as well
+
+```
+{
+  "human" : {
+    "properties" : {
+      "person" : { "type": "string" },
+      "age" : { "type" : "integer" } }}}
+```
+
+### Indexes
+
+* largest building block in ES
+* container for documents / types
+* composable
+
+### Document storage
+
+11:36
+
+Document, routing, Shards
+
+## Querying
+
+A simple query
+
+```
+verb: POST
+index: literature
+type: quote
+action: _search
+search body: {json}
+
+curl -XPOST http://localhost:9200/literature/quote/_search -d'
+{ 
+  "query": {
+    "match": {
+      "person": "jack" }}}'
+```
+
+## Natural language search
+
