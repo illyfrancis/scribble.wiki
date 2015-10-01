@@ -18,3 +18,28 @@
 * push ups 20 sec
 * side star plank with leg ups 1 min per side
 * plank 2 min
+
+### Planks
+
+http://www.menshealth.com/video/22-plank-variations
+
+* plank knee to elbow
+* forearm plank
+* plank walk
+* plank jacks
+* alternating arm plank hold
+* forearm to push up plank
+* alternate leg plank hold
+* superman plank hold
+* side plank hip adduction circle
+* plank barrel roll
+* side plank roll through
+* plank hop to squat
+* alligator plank walk
+* plank down dog to toe tap
+* side plank start hold
+* circular plank
+* buzzsaw
+* plank with single arm fly
+* reverse plank
+* knee tuck to downward dog
